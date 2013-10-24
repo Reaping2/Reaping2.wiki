@@ -1,6 +1,6 @@
 boost:
 szinte pofonegyszerű!
-# hianyzik az osszes build mappa
+
 bootstrap.bat
 
 ha az megvan:
@@ -10,7 +10,7 @@ b2 --with-filesystem --with-exception --with-system --with-thread --with-date_ti
 
 glfw:
 szinte pofonegyszerű!
-# cmake bin mappa nincs!
+
 maketools/build_dependencies.bat-ban írd át a VS patht, mert lusta vagyok VS detektálást kopizni, aztán futtasd.
 
 
@@ -24,3 +24,11 @@ make/ mappában futtasd a premake4 <kiválasztott compiler> [pl. vs2005] [ha nin
 új file hozzáadása után futtass egy premake4-et, az észreveszi az src/ alá pakolt cpp és h fileokat, meg be is zúzza neked projba.
 
 ezt érdemes amúgy git pull után mindig megejteni, valszeg sok meglepetéstől megkímél.
+
+hiányzó mappák javítva.
+
+linux build javítva.
+
+oda szükséged lesz a libxrandr-dev, libxi-dev, cmake és premake4 csomagokra.
+
+illetve a boost .so-it zúzd rá ld_lib_path-ra. persze ha linuxozol, akkor úgyis megoldod izomból.
