@@ -4,15 +4,15 @@ Szóval ha egy fileba rakunk minden assetet, akkor durván megöljük a loading 
 
 Javasolt formátum, draft:
 
- Header:
+    Header:
 
- verzió
+    verzió
 
- checksum
+    checksum
 
- num files
+    num files
 
- num fies darab entry
+    num fies darab entry
 
     Entry: filename
 
@@ -20,11 +20,11 @@ Javasolt formátum, draft:
 
            filesize
 
- (egész header akár gz-zve)
+    (egész header akár gz-zve)
 
- gz-zett file1
+    gz-zett file1
 
- gz-zett file2
+    gz-zett file2
 
 
 mit nyerünk ezzel? gz-vel nem kell seekelni, csak sima OsFile-ban
