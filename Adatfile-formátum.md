@@ -4,11 +4,15 @@ Szóval ha egy fileba rakunk minden assetet, akkor durván megöljük a loading 
 
 Javasolt formátum, draft:
 
-Header:
+ Header:
 
-num files
+ verzió
 
-num fies darab entry
+ checksum
+
+ num files
+
+ num fies darab entry
 
     Entry: filename
 
@@ -16,11 +20,11 @@ num fies darab entry
 
            filesize
 
-(egész header akár gz-zve)
+ (egész header akár gz-zve)
 
-gz-zett file1
+ gz-zett file1
 
-gz-zett file2
+ gz-zett file2
 
 
 mit nyerünk ezzel? gz-vel nem kell seekelni, csak sima OsFile-ban
@@ -31,4 +35,3 @@ full directory tree megvan a package initkor
 
 mivel ez saját tömörítőt igényel, így a mentés is történhet ilyen formátumba
 
-izé, az egész elején verzió, checksum! kötelező
