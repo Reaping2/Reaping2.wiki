@@ -5,7 +5,7 @@ bootstrap.bat
 
 ha az megvan:
 
-b2 --with-filesystem --with-exception --with-system --with-thread --with-date_time
+b2 --with-filesystem --with-exception --with-system --with-thread --with-date_time --with-program_options
 
 
 glfw:
