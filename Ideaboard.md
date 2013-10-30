@@ -13,9 +13,9 @@ Power-ups
 Weapons
 -------
 Only 2 type of weapon at a time, player can switch
+
+- Firearms
 | weapon type            | primary    | alternative        |
-| :--------------------: | :--------: | :----------------: |
-|                          _firearms_                      |
 | :--------------------: | :--------: | :----------------: |
 | pistols, dual pistols  | shot       | fast,less accurate |
 | shotgun                | shot       | saw-off            |
@@ -25,11 +25,14 @@ Only 2 type of weapon at a time, player can switch
 | flamethrower           | flame      | flameball          |
 | lawnmover              |            |                    |
 
-|             _powerup weapons use one time_               |
+- Use once
+| weapon type            | primary    | alternative        |
 | :--------------------: | :--------: | :----------------: |
 | crazy bunny            | once       | -                  |
 | nuke                   | once       | -                  |
-|                         _deployable_                     |
+
+- Deployable
+| weapon type            | primary    | alternative        |
 | :--------------------: | :--------: | :----------------: |
 | mine                   |            | -                  |
 | booby trap             |            | -                  |
