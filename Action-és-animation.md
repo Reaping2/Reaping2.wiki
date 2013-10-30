@@ -17,3 +17,5 @@ Ez eddig core szint, megjelenítésről most lesz szó.
 
 Szóval a renderer ismeri egy-egy actorról, hogy milyen actiont hajt végre, és annak hányadik százalékánál tart. Ez alapján egy sprite-progression megfelelő elemét ki tudja választani, és azt rendereli ki.
 Szóval a renderer nem foglalkozik az animálás időzítésével. Ő csak kirajzolja a scene pillanatnyi állapotát.
+
+És lesz még egy Asset is a controller, meg az Action között. Ez fogja tudni vezérelni az Actionököt :D
