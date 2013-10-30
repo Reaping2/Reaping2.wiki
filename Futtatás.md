@@ -1,0 +1,1 @@
+Előnyös a cuccost úgy futtatni, hogy a run/ tartalma benne van a working dirben. Mivel a runt felcommitoljuk, így azt megadni working dirként nem szerencsés, erre majd csinálok vmi scriptet, hogy legyen egy felcommitolt run_tmpl, és azt másolja át run/ alá, ami .gitignoreolva lesz, de ez még a jövő zenéje.
