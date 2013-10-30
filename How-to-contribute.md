@@ -14,3 +14,5 @@ Hozz létre egy github usert magadnak, és add hozzá a contributorok listájáh
 **git pull**           update from remote
 
 **git reset --hard HEAD^** ha valamit nagyon elkummantottal
+
+**git checkout -- <file>** reverteli a <file> filet/fileokat (lehet benne wildcard)
