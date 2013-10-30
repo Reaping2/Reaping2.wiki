@@ -15,6 +15,7 @@ Weapons
 Only 2 type of weapon at a time, player can switch
 
 - Firearms
+
 | weapon type            | primary    | alternative        |
 | :--------------------: | :--------: | :----------------: |
 | pistols, dual pistols  | shot       | fast,less accurate |
@@ -26,12 +27,14 @@ Only 2 type of weapon at a time, player can switch
 | lawnmover              |            |                    |
 
 - Use once
+
 | weapon type            | primary    | alternative        |
 | :--------------------: | :--------: | :----------------: |
 | crazy bunny            | once       | -                  |
 | nuke                   | once       | -                  |
 
 - Deployable
+
 | weapon type            | primary    | alternative        |
 | :--------------------: | :--------: | :----------------: |
 | mine                   |            | -                  |
