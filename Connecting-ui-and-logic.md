@@ -43,5 +43,5 @@ a select few well defined functions with well defined arguments
 	hátránya:
 	-kevésbé általános
 	-új funkció hozzáadásához két helyen kell a kódhoz nyúlni
-	-player elérése nemtriviális (player controller persze továbbra is egy smartptr/singleton lesz, mert análkül nem lehet mit kezdeni)
+	-player elérése nemtriviális (player controller smartptr/singleton?)
 	-kell egy string->fv mapping, hogy a ui tudjon hivatkozni rá
