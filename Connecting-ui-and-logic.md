@@ -45,3 +45,7 @@ a select few well defined functions with well defined arguments
 	-új funkció hozzáadásához két helyen kell a kódhoz nyúlni
 	-player elérése nemtriviális (player controller smartptr/singleton?)
 	-kell egy string->fv mapping, hogy a ui tudjon hivatkozni rá
+
+Hosszú távon tök8. A két opció ugyanaz, más szintaxissal.
+
+RootModel::Get()("player")("x") meg ObjectAccessor::Get().GetPlayer().GetX(). Kicsit másutt van a string->value resolution.
