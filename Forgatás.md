@@ -32,3 +32,7 @@ linux build javítva.
 oda szükséged lesz a libxrandr-dev, libxi-dev, cmake és premake4 csomagokra.
 
 illetve a boost .so-it zúzd rá ld_lib_path-ra. persze ha linuxozol, akkor úgyis megoldod izomból.
+
+Hehe. szori. https://bitbucket.org/premake/premake-dev kell a build script generáláshoz, az excludeok miatt.
+
+Good news, everyone! Át lesz rakva cmakere, mert egy pöppet kiforrottabb rendszer :)
