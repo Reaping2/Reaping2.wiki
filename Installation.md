@@ -24,7 +24,7 @@ install the following:
 * glm ( http://glm.g-truc.net/0.9.5/index.html )
 * libogg and libvorbis ( https://www.xiph.org/downloads/ , you'll have to compile from source )
 * libpng ( http://www.libpng.org/pub/png/libpng.html , compile from source )
-* zlib ( http://www.zlib.net/ , compile from source )
+* zlib ( http://www.zlib.net/ )
 * portaudio19 ( http://www.portaudio.com/docs/v19-doxydocs/compile_windows.html , compile from source )
 
 ( Of course it's not necessary to use the precompiled installers, it's encouraged to compile your own. Who knows what's in the precompiled stuff, anyway. )
