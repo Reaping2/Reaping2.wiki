@@ -1,6 +1,7 @@
-# Dependencies:
+## Dependencies:
 
-Linux: run install_deps.sh from the maketools folder, or manually install the followinf libraries:
+### Linux: 
+run install_deps.sh from the maketools folder, or manually install the followinf libraries:
 * libboost-all-dev
 * glew-dev
 * glfw3-dev
@@ -14,7 +15,7 @@ Linux: run install_deps.sh from the maketools folder, or manually install the fo
 * libXrandr
 * libXi
 
-Windows:
+### Windows:
 
 install the following:
 * boost ( http://sourceforge.net/projects/boost/files/boost-binaries/ )
