@@ -29,4 +29,8 @@ install the following:
 
 ( Of course it's not necessary to use the precompiled installers, it's encouraged to compile your own. Who knows what's in the precompiled stuff, anyway. )
 
+As for libpng and portaudio it is recommended to use CMake for solution generation, as that assures automatic dependency detection, and you can specify the ZLIB include / library path instead of having to use a hardcoded one.
+
+When in doubt, build multi-threaded dll and multi-threaded debug dll (/MD, /MDd) configurations.
+
 After installation, you'll have to set up a few environment variables.
