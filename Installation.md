@@ -77,7 +77,9 @@ PORTAUDIO_CMAKE_INCLUDEDIR is the directory containing `options_cmake.h` generat
 
 ### Troubleshooting
 * Internal error in cl exe in glm:
+
 ** ms compilers suck major donkeyballs. switch to a real operating system. if you're fixated upon using that shitbucket they call a compiler, try downgrading glm to 0.9.4.
 
 * this still won't link:
+
 ** use build_dependencies and configure the environment variables to use the libs under deps.
