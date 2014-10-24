@@ -76,5 +76,8 @@ After installation, you'll have to set up a few environment variables:
 PORTAUDIO_CMAKE_INCLUDEDIR is the directory containing `options_cmake.h` generated when (and if) you used CMake to build portaudio. If you didn't use cmake, then omit it.
 
 ### Troubleshooting
-Internal error in cl exe in glm:
-*ms compilers suck major donkeyballs. switch to a real operating system. if you're fixated upon using that shitbucket they call a compiler, try downgrading glm to 0.9.4.
+* Internal error in cl exe in glm:
+** ms compilers suck major donkeyballs. switch to a real operating system. if you're fixated upon using that shitbucket they call a compiler, try downgrading glm to 0.9.4.
+
+* this still won't link:
+** use build_dependencies and configure the environment variables to use the libs under deps.
