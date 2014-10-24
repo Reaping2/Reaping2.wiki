@@ -18,7 +18,7 @@ run install_deps.sh from the maketools folder, or manually install the following
 ### Windows:
 
 install the following:
-* boost ( http://sourceforge.net/projects/boost/files/boost-binaries/ )
+* boost ( http://sourceforge.net/projects/boost/files/boost-binaries/ , 32bit recommended, a few symbols aren't found in 64bit, and I don't know windows well enough / can't be arsed to meddle with windows to figure out why )
 * glew ( http://glew.sourceforge.net/ )
 * glfw ( http://sourceforge.net/projects/glfw/files/glfw/3.0.4/ )
 * glm ( http://glm.g-truc.net/0.9.5/index.html )
