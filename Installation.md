@@ -15,6 +15,7 @@ run install_deps.sh from the maketools folder, or manually install the following
 * libXrandr
 * libXi
 * xorg-dev
+
 You might have to update boost and glm to a newer version than available in your distro's repository.
 
 ### Windows:
