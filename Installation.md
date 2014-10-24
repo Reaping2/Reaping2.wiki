@@ -36,22 +36,39 @@ When in doubt, build multi-threaded dll and multi-threaded debug dll (/MD, /MDd)
 After installation, you'll have to set up a few environment variables:
 
 `BOOST_INCLUDEDIR=c:\local\boost_1_55_0\
+
 BOOST_LIBRARYDIR=c:\local\boost_1_55_0\lib64-msvc-9.0\
+
 GLEW_INCLUDEDIR=c:\local\glew-1.11.0\include\
+
 GLEW_LIBRARYDIR=c:\local\glew-1.11.0\lib\Release\Win32\
+
 GLFW_INCLUDEDIR=c:\local\glfw-3.0.4.bin.WIN64\include\
+
 GLFW_LIBRARYDIR=c:\local\glfw-3.0.4.bin.WIN64\lib-msvc110\
+
 GLM_INCLUDEDIR=c:\local\glm\
+
 LIBOGG_INCLUDEDIR=c:\local\libogg-1.3.2\include\
+
 LIBOGG_LIBRARYDIR=c:\local\libogg-1.3.2\win32\VS2008\Win32\Release\
+
 LIBVORBIS_INCLUDEDIR=c:\local\libvorbis-1.3.4\include\
+
 LIBVORBIS_LIBRARYDIR=c:\local\libvorbis-1.3.4\win32\VS2008\Win32\Release\
+
 PNG_INCLUDEDIR=c:\local\lpng1612\
+
 PNG_LIBRARYDIR=c:\local\lpng1612\build\Release\
+
 PORTAUDIO_CMAKE_INCLUDEDIR=c:\local\portaudio\cmakebuild\
+
 PORTAUDIO_INCLUDEDIR=c:\local\portaudio\include\
+
 PORTAUDIO_LIBRARYDIR=c:\local\portaudio\cmakebuild\RelWithDebInfo\
+
 ZLIB_INCLUDEDIR=c:\local\zlib\include\
+
 ZLIB_LIBRARYDIR=c:\local\zlib\lib\
 `
 
