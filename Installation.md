@@ -54,4 +54,5 @@ PORTAUDIO_LIBRARYDIR=c:\local\portaudio\cmakebuild\RelWithDebInfo\
 ZLIB_INCLUDEDIR=c:\local\zlib\include\
 ZLIB_LIBRARYDIR=c:\local\zlib\lib\
 `
+
 PORTAUDIO_CMAKE_INCLUDEDIR is the directory containing `options_cmake.h` generated when (and if) you used CMake to build portaudio. If you didn't use cmake, then omit it.
