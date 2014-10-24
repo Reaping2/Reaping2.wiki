@@ -1,7 +1,7 @@
 ## Dependencies:
 
 ### Linux: 
-run install_deps.sh from the maketools folder, or manually install the followinf libraries:
+run install_deps.sh from the maketools folder, or manually install the following libraries:
 * libboost-all-dev
 * glew-dev
 * glfw3-dev
