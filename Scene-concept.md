@@ -1,28 +1,51 @@
 Declaring an actor:
+
 [
+
  { "name":"wall",   "components": [ { "name":"wall_collision_component" } ] },
+
  { "name":"player", "components": [ { "name":"collision_component" }, 
+
  { "name":"health_component" } ] }, { "name":"shot" }
+
 ]
+
 Sample map event concept:
+
 [{ "type":"spawn_creep", "creep":
+
      [{ "type":"wall", "modify_component":
+
          [
+
           { "name":"position_component", "values":[{ "x":100,"y":120 }]},
+
           { "name":"health_component", "values":[{ "health":200 }]}
+
          ]
+
      }]
+
 }]
 
 Same with another syntax:
+
 [{ "type":"spawn_creep", "creep":
+
      [{ "type":"wall", "modify_component":
+
          [
+
           { "position_component", [{ "x":100,"y":120 }]},
+
           { "health_component", [{ "health":200 }]}
+
          ]
+
      }]
+
 }]
+
 Hungarian from skype sry:
 ugye elhagyható a key, ha nincs értelme, vagy nem opcionális, vagy jobban olvasható
 
