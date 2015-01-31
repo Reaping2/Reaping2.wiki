@@ -29,6 +29,7 @@ install the following:
 * libpng ( http://www.libpng.org/pub/png/libpng.html , compile from source )
 * zlib ( http://www.zlib.net/ )
 * portaudio19 ( http://www.portaudio.com/docs/v19-doxydocs/compile_windows.html , compile from source )
+* enet( http://enet.bespin.org/Downloads.html , compile from source (upgrade from .dsp) )
 
 ( Of course it's not necessary to use the precompiled installers, it's encouraged to compile your own. Who knows what's in the precompiled stuff, anyway. )
 
