@@ -74,6 +74,10 @@ After installation, you'll have to set up a few environment variables:
 
 `ZLIB_LIBRARYDIR=c:\local\zlib\lib\`
 
+`ENET_INCLUDEDIR=c:\local\enet-1.3.12\include\`
+
+`ENET_LIBRARYDIR=c:\local\enet-1.3.12\Release\`
+
 (The paths used are only an example. Adapt them according to your own setup.)
 
 PORTAUDIO_CMAKE_INCLUDEDIR is the directory containing `options_cmake.h` generated when (and if) you used CMake to build portaudio. If you didn't use cmake, then omit it.
