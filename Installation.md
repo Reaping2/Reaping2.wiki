@@ -1,89 +1,69 @@
 ## Dependencies:
 
 ### Linux: 
-run install_deps.sh from the maketools folder, or manually install the following libraries:
-* libboost-all-dev
-* glew-dev
-* glfw3-dev
-* glm-dev
-* libogg-dev
-* libvorbis-dev
-* libpng-dev
-* zlibc-dev
-* portaudio19-dev
-* libX11
-* libXrandr
-* libXi
-* xorg-dev
 
-You might have to update boost and glm to a newer version than available in your distro's repository.
+* Using bundled dependencies:
+```
+cmake -Hdeps -Bbuild-deps -DUSE_BUNDLED_DEFAULT=on
+cmake --build build-deps
+```
+
+* Using packages from your distribution:
+
+Install the following (**Ubuntu / Debian**):
+
+```
+sudo apt-get install libglfw3-dev zlibc libpng12-dev libogg-dev libvorbis-dev libasound2-dev portaudio19-dev libglew-dev libglm-dev libxrandr-dev libxi-dev libenet-dev
+```
+
+As of Ubuntu 15.10 (the latest release at the time of writing this), the highest boost version is 1.58, but we need newer. The easiest way is to use the [bundled boost](#more-configuration-for-bundled-dependencies) version from `deps/`:
+
+```
+# Note: on Linux the dependencies are not enabled by default, so the following will build _only_ boost
+cmake -Hdeps -Bbuild-deps -DUSE_BUNDLED_BOOST=on
+cmake --build build-deps
+```
 
 ### Windows:
 
-install the following:
-* boost ( http://sourceforge.net/projects/boost/files/boost-binaries/ , 32bit recommended, a few symbols aren't found in 64bit, and I don't know windows well enough / can't be arsed to meddle with windows to figure out why )
-* glew ( http://glew.sourceforge.net/ )
-* glfw ( http://sourceforge.net/projects/glfw/files/glfw/3.0.4/ )
-* glm ( http://glm.g-truc.net/0.9.5/index.html )
-* libogg and libvorbis ( https://www.xiph.org/downloads/ , you'll have to compile from source )
-* libpng ( http://www.libpng.org/pub/png/libpng.html , compile from source )
-* zlib ( http://www.zlib.net/ )
-* portaudio19 ( http://www.portaudio.com/docs/v19-doxydocs/compile_windows.html , compile from source )
-* enet ( http://enet.bespin.org/Downloads.html , compile from source (upgrade from .dsp) )
+Only a few of the dependencies have pre-compiled binaries for windows, but even if an installer exists in some cases, it's a bit of a pain to get them one by one and ensure CMake finds them.
 
-( Of course it's not necessary to use the precompiled installers, it's encouraged to compile your own. Who knows what's in the precompiled stuff, anyway. )
+Therefore the recommended way is to use the [bundled dependencies](#more-configuration-for-bundled-dependencies) under `deps/` to compile all of them in one go (and this way it's also easier to ensure that they are compiled with the same MSVC version).
 
-As for libpng and portaudio it is recommended to use CMake for solution generation, as that assures automatic dependency detection, and you can specify the ZLIB include / library path instead of having to use a hardcoded one.
+```
+cmake -Hdeps -Bbuild-deps
+cmake --build build-deps
+```
 
-When in doubt, build multi-threaded dll and multi-threaded debug dll (/MD, /MDd) configurations.
+## Reaping2 build instructions
 
-After installation, you'll have to set up a few environment variables:
+If all dependencies are available, compiling Reaping2 itself should be as simple as
 
-`BOOST_INCLUDEDIR=c:\local\boost_1_55_0\`
+```
+mkdir build
+cd build
+cmake ..
+make
+```
 
-`BOOST_LIBRARYDIR=c:\local\boost_1_55_0\lib64-msvc-9.0\`
+## More configuration for bundled dependencies
 
-`GLEW_INCLUDEDIR=c:\local\glew-1.11.0\include\`
+A separate (from the main folder) CMake project is available under `deps/`, which includes scripts to build all dependencies using the CMake ExternalProject module.
 
-`GLEW_LIBRARYDIR=c:\local\glew-1.11.0\lib\Release\Win32\`
+The following noteworthy options/parameters are used by this project:
 
-`GLFW_INCLUDEDIR=c:\local\glfw-3.0.4.bin.WIN64\include\`
-
-`GLFW_LIBRARYDIR=c:\local\glfw-3.0.4.bin.WIN64\lib-msvc110\`
-
-`GLM_INCLUDEDIR=c:\local\glm\`
-
-`LIBOGG_INCLUDEDIR=c:\local\libogg-1.3.2\include\`
-
-`LIBOGG_LIBRARYDIR=c:\local\libogg-1.3.2\win32\VS2008\Win32\Release\`
-
-`LIBVORBIS_INCLUDEDIR=c:\local\libvorbis-1.3.4\include\`
-
-`LIBVORBIS_LIBRARYDIR=c:\local\libvorbis-1.3.4\win32\VS2008\Win32\Release\`
-
-`PNG_INCLUDEDIR=c:\local\lpng1612\`
-
-`PNG_LIBRARYDIR=c:\local\lpng1612\build\Release\`
-
-`PORTAUDIO_CMAKE_INCLUDEDIR=c:\local\portaudio\cmakebuild\`
-
-`PORTAUDIO_INCLUDEDIR=c:\local\portaudio\include\`
-
-`PORTAUDIO_LIBRARYDIR=c:\local\portaudio\cmakebuild\RelWithDebInfo\`
-
-`ZLIB_INCLUDEDIR=c:\local\zlib\include\`
-
-`ZLIB_LIBRARYDIR=c:\local\zlib\lib\`
-
-`ENET_INCLUDEDIR=c:\local\enet-1.3.12\include\`
-
-`ENET_LIBRARYDIR=c:\local\enet-1.3.12\Release\`
-
-(The paths used are only an example. Adapt them according to your own setup.)
-
-PORTAUDIO_CMAKE_INCLUDEDIR is the directory containing `options_cmake.h` generated when (and if) you used CMake to build portaudio. If you didn't use cmake, then omit it.
-
-### Troubleshooting
-* Internal error in cl exe in glm: ms compilers suck major donkeyballs. switch to a real operating system. if you're fixated upon using that shitbucket they call a compiler, try downgrading glm to 0.9.4.
-
-* still won't link: use build_dependencies and configure the environment variables to use the libs under deps.
+* `USE_BUNDLED_DEFAULT`
+  * Sets the default value for the `USE_BUNDLED_<DependencyName>` options. If not set, this is `ON` for WIN32 systems, and `OFF` for others. Explicitly setting the option for a dependency will take precedence.
+* `USE_BUNDLED_BOOST`
+* `USE_BUNDLED_GLEW`
+* `USE_BUNDLED_GLFW`
+* `USE_BUNDLED_GLM`
+* `USE_BUNDLED_LIBOGG`
+* `USE_BUNDLED_LIBVORBIS`
+* `USE_BUNDLED_ZLIB`
+* `USE_BUNDLED_LIBPNG`
+* `USE_BUNDLED_PORTAUDIO`
+* `USE_BUNDLED_ENET`
+  * These options toggle whether a specific dependency should be included in the build.
+* `REAPING2_DEPS_INSTALL_DIR`
+  * Default value: `deps/../local`. This is the root location where the headers and libraries are copied. **Note:** the same parameter is used by the Reaping2 CMake project (with the default value pointing to the same location) - if set, the path is used when searching for the dependent packages.
