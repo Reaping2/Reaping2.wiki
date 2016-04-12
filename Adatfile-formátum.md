@@ -10,6 +10,7 @@ Header
 * Entries (number of file times) file metadata
 
 Data
+* raw data dump
 
 ## Header:
 
@@ -21,46 +22,27 @@ Data
 
 * (a single) Entry:
  * file path (path size + path serialized)
- * uncompressed location: file offset + size
+ * compressed location: file offset + size
 
 This header is constructed in the memory and before storing it in a regular file. It is compressed before written into file.
 
-========================================================================
-
-Mé nem jó a tar.gz ? gz-ben seekelni szopás, mert lassú a cucc kegyetlenül (kb. elejétől elkezd deflateelni, amíg elég byteot ki nem olvasott. boá.).
-
-Szóval ha egy fileba rakunk minden assetet, akkor durván megöljük a loading speedet, pedig a kétfileos progik rokonszenvesek.
-
-Javasolt formátum, draft:
-
-    Header:
-
-    verzió
-
-    checksum
-
-    num files
-
-    num fies darab entry
-
-    Entry: filename
-
-           start offset
-
-           filesize
-
-    (egész header akár gz-zve)
-
-    gz-zett file1
-
-    gz-zett file2
+## Data
+* the files are compressed and the compressed data is concatenated in the order specified by the header entries
 
 
-mit nyerünk ezzel? gz-vel nem kell seekelni, csak sima OsFile-ban
+### What's in the files
+The required resources like UI descriptor JSONs, textures, ...
 
-full directory tree megvan a package initkor
+### Why have one single file
+Simplicity. The application is planned to consist of 2 files: the program and the data. This simplifies resource handling because only 1 file needs to be taken care of.
 
-!!tudjuk támogatni a kétfileos játék koncepciót :)
+### Why not tar.gz
+Seeking in tar.gz is inefficient, because tar.gz is slow
 
-mivel ez saját tömörítőt igényel, így a mentés is történhet ilyen formátumba
+### What do we gain with the proposed (and implemented) file format compared to tar.gz
+* the full directory tree is available by reading only the header
+* seeking to a specific file is simple because position and size info is in the header
+
+### Drawbacks
+Too big data file can have large impact on loading speed.
 
