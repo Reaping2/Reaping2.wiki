@@ -23,7 +23,7 @@ Data
  * file path (path size + path serialized)
  * uncompressed location: file offset + size
 
-This header is constructed in the memory and before storing it in a regular file, it is compressed.
+This header is constructed in the memory and before storing it in a regular file. It is compressed before written into file.
 
 ========================================================================
 
