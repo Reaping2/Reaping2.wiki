@@ -29,9 +29,7 @@ So basically something like this drives the system (it is not correct, but you g
 where Engine.update() is something like this
 
  `for ( system : allTheSystems )`
-
      for ( actor : allTheActors )
-
          system.update(actor)
 ## Scene
 ?
