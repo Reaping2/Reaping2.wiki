@@ -13,10 +13,11 @@ Data
 
 ## Header:
 
-* magic number
-* version
-* checksum
-* number of files
+* general data:
+  * magic number
+  * version
+  * checksum
+  * number of files
 
 * (a single) Entry:
  * file path (path size + path serialized)
