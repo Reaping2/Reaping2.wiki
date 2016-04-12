@@ -24,11 +24,13 @@ One central piece of the application is the Engine. Engine contains the systems 
 
 So basically something like this drives the system (it is not correct, but you get the basic idea):
 
-`while (true) Engine.update()`
+`while (true)`
+    Engine.update()
 
 where Engine.update() is something like this
 
  `for ( system : allTheSystems )`
+
      for ( actor : allTheActors )
          system.update(actor)
 ## Scene
