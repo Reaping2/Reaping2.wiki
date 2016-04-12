@@ -31,7 +31,9 @@ while (true)
 where Engine.update() is something like this
 
 `for ( system : allTheSystems )`
+
 `   for ( actor : allTheActors )`
+
 `       system.update(actor)`
 ## Scene
 ?
