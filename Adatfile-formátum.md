@@ -21,7 +21,7 @@ Data
 
 * (a single) Entry:
  * file path (path size + path serialized)
- * file offset + size
+ * uncompressed location: file offset + size
 
 This header is constructed in the memory and before storing it in a regular file, it is compressed.
 
