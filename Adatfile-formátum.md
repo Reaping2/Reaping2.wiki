@@ -1,23 +1,31 @@
 ============================ UNDER CONSTRUCTION ====================================
 
-File format:
+# File format:
+
 The file format consists of these major parts:
+
 Header
+
 * General data
 * Entries (number of file times) file metadata
+
 Data
 
-Header:
+Header:## 
+
 * magic number
 * version
 * checksum
 * number of files
-(a single) Entry:
-* file path (path size + path serialized)
-* file offset + size
+
+* (a single) Entry:
+ * file path (path size + path serialized)
+ * file offset + size
 
 This header is constructed in the memory and before storing it in a regular file, it is compressed.
+
 ========================================================================
+
 Mé nem jó a tar.gz ? gz-ben seekelni szopás, mert lassú a cucc kegyetlenül (kb. elejétől elkezd deflateelni, amíg elég byteot ki nem olvasott. boá.).
 
 Szóval ha egy fileba rakunk minden assetet, akkor durván megöljük a loading speedet, pedig a kétfileos progik rokonszenvesek.
