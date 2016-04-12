@@ -1,34 +1,28 @@
-============================ UNDER CONSTRUCTION ====================================
-
 # File format:
 
 The file format consists of these major parts:
 
 Header
-
 * General data
-* Entries (number of file times) file metadata
+* Entries (number of file times the file metadata)
 
 Data
 * raw data dump
 
 ## Header:
-
 * general data:
   * magic number
   * version
   * checksum
   * number of files
-
 * (a single) Entry:
- * file path (path size + path serialized)
+ * file path (path size + path name serialized)
  * compressed location: file offset + size
 
-This header is constructed in the memory and before storing it in a regular file. It is compressed before written into file.
+This header is constructed in the memory and compressed before storing it in a regular file.
 
 ## Data
 * the files are compressed and the compressed data is concatenated in the order specified by the header entries
-
 
 ### What's in the files
 The required resources like UI descriptor JSONs, textures, ...
