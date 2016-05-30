@@ -15,21 +15,37 @@ When starting main -s, the game registers itself with the central server. The ce
 == basic workflow ==
 
 HM: host machine
+
 CM: client machine
+
 CS: central server
+
 main -s:
+
      - HM->CS: request registration
+
      - CS->HM: check reachability (port forwarding)
+
      - need a kind of heartbeat to handle if HM is shut down
+
 main -c:
+
      - CM->CS: request available server
+
      - CS: no available server? spawn main -s locally, bind to client IP ( see later )
+
            also need a kind of heartbeat, so the process is shut down if no clients connect
+
      - CS->CM: return available servers
+
      - CM: select server ( how to determine which one to use? 1st draft: use first found)
+
      - CM<->HM game
 
 == Undef ==
+
 main -h: how to handle actually starting the game? idea: main -s is locked to a list of IPs ( localhost, own outside IP, first client's IP that initiated the spawning of the process ) for a preconfigured time. if game is not started until then, anyone can start the game
+
 limit max gametime to prevent idleing?
+
 forced halt of server process after goals reached? (need goals for all game modes!)
