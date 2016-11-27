@@ -1,20 +1,25 @@
 ### szürke árnyalat
 szürke árnyalatú ikonok (pistoly, benne gömb szürke)
+
 ### fal tipus: 
 * fa
 * tégla
 * ?
+
 ### boarder:
 3 variácó legyen
+
 ### pálya anyag: 
 * fű
 * sivatagos
 * ?
 ### akadály: 
+
 * hol -> földből / falból 
 * mi -> tüskék / fűrész 
 ### katonák:
 vállai más színűek legyenek
+
 ### pickup konfigurálható szinezés:
 * fegyver - piros
 * flash - kék - (majd használhatom)
@@ -30,6 +35,7 @@ vállai más színűek legyenek
 ### víz:
 3 variácó legyen
 animálni -> áron, hogy lehet shaderrel támogatni?
+
 ### 5 féle ellenség:
 * kicsi közelharcos I
 * kicsi közelharcos II
@@ -45,16 +51,22 @@ animálni -> áron, hogy lehet shaderrel támogatni?
 
 ### láda:
 Amit kinyitok és kiesik valami (dark matter, loot).
+
 ### teleport:
 * átmeegy másik pályára és ekkor pálya ujragenerálása
 * minden, ami nálam van viszem magammal tovább
+
 ### fegyverek használata:
 Több fegyver legyen a játékosnál és tudjon váltogatni köztük.
+
 ### special item:
 Több item legyen a játékosnál és tudjon váltogatni köztük.
+
 ### töltény:
 Véges mennyiségű lövedéket tartalmazzon a fegyver.
+
 ### búvóhely:
 Valami alá be tudja bújni.
+
 ### room:
 Legyen 20 room.
