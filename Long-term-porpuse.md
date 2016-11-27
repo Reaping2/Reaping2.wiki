@@ -42,7 +42,8 @@
 * dark matter (Sötét anyagból vásárlás. Kiesik az enemyből halálkor és fel kell venni X sec-en belül, vagy bebuktad.)
 
 ### láda:
-Amit kinyitok és kiesik valami (dark matter, loot).
+Amit kinyitok és kiesik valami, avagy nem :) (dark matter, loot).
+
 ![](https://67.media.tumblr.com/6801c9a38f52122f1d5278eb05c3b707/tumblr_nusxcegHWE1udwnp5o1_400.gif)
 
 ### búvóhely:
@@ -65,7 +66,7 @@ vállai más színűek legyenek
 
 ### működjön multi playerben a játék
 
-### gömb + fegyver + szines legyen -> DEV
+### a szürke árnyalatú fegyver majd szines legyen -> DEV
 
 ### spanoláskor waypoint legyen
 
@@ -86,3 +87,4 @@ Több item legyen a játékosnál és tudjon váltogatni köztük.
 
 ### töltény:
 Véges mennyiségű lövedéket tartalmazzon a fegyver.
+![](http://iruntheinternet.com/lulzdump/images/grumpy-cat-firing-gun-paintball-sad-cat-14159035641.gif?id=)
