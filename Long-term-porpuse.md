@@ -13,8 +13,8 @@ szürke árnyalatú ikonok (pistoly, benne gömb szürke)
 * fű
 * sivatagos
 * ?
-### akadály: 
 
+### akadály:
 * hol -> földből / falból 
 * mi -> tüskék / fűrész 
 ### katonák:
