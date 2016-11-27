@@ -1,16 +1,18 @@
 ### szürke árnyalat
 szürke árnyalatú ikonok (pistoly, benne gömb szürke)
 ### fal tipus: 
-fa, tégla, ?
+* fa
+* tégla
+* ?
 ### boarder:
 3 variácó legyen
 ### pálya anyag: 
-fű
-sivatagos
-? ötletek kellenek
+* fű
+* sivatagos
+* ?
 ### akadály: 
-földből / falból 
-tüskék / fűrész
+* hol -> földből / falból 
+* mi -> tüskék / fűrész 
 ### katonák:
 vállai más színűek legyenek
 ### pickup konfigurálható szinezés:
@@ -36,23 +38,23 @@ animálni -> áron, hogy lehet shaderrel támogatni?
 * nagy (nagy darab, dagadt agyagbember, vagy akármi. Farkát csapkodó pöcsorrú láma)
 
 ### boltos:
-boltos = "öreg úr csillámpónis varázskalappal"
-pickupok = dolgok, amiket megvehetek
-room = falakon világítson fákja pl, legyen asztal, és sokpókháló, ötletek!
-dark matter (Sötét anyagból vásárlás. Kiesik az enemyből halálkor és fel kell venni X sec-en belül, vagy bebuktad.)
+* boltos = "öreg úr csillámpónis varázskalappal"
+* pickupok = dolgok, amiket megvehetek
+* room = falakon világítson fákja pl, legyen asztal, és sokpókháló, ötletek!
+* dark matter (Sötét anyagból vásárlás. Kiesik az enemyből halálkor és fel kell venni X sec-en belül, vagy bebuktad.)
 
 ### láda:
 Amit kinyitok és kiesik valami (dark matter, loot).
 ### teleport:
-átmeegy másik pályára és ekkor pálya ujragenerálása
-minden, ami nálam van viszem magammal tovább
+* átmeegy másik pályára és ekkor pálya ujragenerálása
+* minden, ami nálam van viszem magammal tovább
 ### fegyverek használata:
 Több fegyver legyen a játékosnál és tudjon váltogatni köztük.
 ### special item:
 Több item legyen a játékosnál és tudjon váltogatni köztük.
-### Töltény:
+### töltény:
 Véges mennyiségű lövedéket tartalmazzon a fegyver.
-### Búvóhely:
+### búvóhely:
 Valami alá be tudja bújni.
-### Room:
+### room:
 Legyen 20 room.
