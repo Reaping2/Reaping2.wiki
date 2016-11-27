@@ -1,4 +1,5 @@
 # MEDIA:
+![](https://media.giphy.com/media/5wWf7HapUvpOumiXZRK/giphy.gif)
 
 ### szürke árnyalat
 szürke árnyalatú ikonok (pistoly, benne gömb szürke)
@@ -52,6 +53,7 @@ Valami alá be lehessen bújni.
 Legyen 20 room.
 
 # DEV:
+![](http://i.imgur.com/9CR7bY0.gif)
 
 ### katonák:
 vállai más színűek legyenek
