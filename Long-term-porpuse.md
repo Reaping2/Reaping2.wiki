@@ -3,7 +3,7 @@
 ### szürke árnyalat
 szürke árnyalatú ikonok (pistoly, benne gömb szürke)
 
-![(http://stockfresh.com/files/p/patrimonio/m/13/4596725_stock-vector-crayfish-lobster-aiming-shotgun-circle-cartoon.jpg)]
+![](http://stockfresh.com/files/p/patrimonio/m/13/4596725_stock-vector-crayfish-lobster-aiming-shotgun-circle-cartoon.jpg)
 
 ### fal tipus: 
 * fa
