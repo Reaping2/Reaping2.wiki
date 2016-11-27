@@ -27,14 +27,13 @@
 * ?
 * ? 
 
-![](http://vignette1.wikia.nocookie.net/ajstories/images/3/34/Villain-zombie-enemy-game-character-sprite-sheet-sidescroller-limbo-stickman-game-asset-flying-flappy-animation-gui-mobile-games-gameart-game-art-590.gif/revision/latest?cb=20150817220438)
-
 ### 5 féle ellenség:
 * kicsi közelharcos I
 * kicsi közelharcos II
 * kicsi távolsági I
 * kicsi távolsági II
 * nagy (nagy darab, dagadt agyagbember, vagy akármi. Farkát csapkodó pöcsorrú láma)
+![](http://vignette1.wikia.nocookie.net/ajstories/images/3/34/Villain-zombie-enemy-game-character-sprite-sheet-sidescroller-limbo-stickman-game-asset-flying-flappy-animation-gui-mobile-games-gameart-game-art-590.gif/revision/latest?cb=20150817220438)
 
 ### boltos:
 * boltos = "öreg úr csillámpónis varázskalappal"
@@ -72,10 +71,10 @@ vállai más színűek legyenek
 ### víz:
 animálni -> áron, hogy lehet shaderrel támogatni?
 
-![](http://vignette4.wikia.nocookie.net/runescape2/images/d/df/Cabbage_teleport.gif/revision/latest?cb=20150613073519)
 ### teleport:
 * átmegy másik pályára és ekkor pálya ujragenerálása
 * minden, ami nálam van viszem magammal tovább
+![](http://vignette4.wikia.nocookie.net/runescape2/images/d/df/Cabbage_teleport.gif/revision/latest?cb=20150613073519)
 
 ### fegyverek használata:
 Több fegyver legyen a játékosnál és tudjon váltogatni köztük.
