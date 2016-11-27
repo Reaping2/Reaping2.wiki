@@ -1,7 +1,7 @@
 # MEDIA:
 ![](https://media.giphy.com/media/5wWf7HapUvpOumiXZRK/giphy.gif)
 
-### szürke árnyalatú ikonok (pistolyon belül gömbös szürke árnyalat: [katt](https://drive.google.com/file/d/0BxK-fbAHek-bRFZVQjViQVRhRjQ/view?usp=sharing))
+### szürke árnyalatú ikonok (pisztolyon belül gömbös szürke árnyalat: [katt](https://drive.google.com/file/d/0BxK-fbAHek-bRFZVQjViQVRhRjQ/view?usp=sharing))
 
 ### fal típus: 
 * fa
