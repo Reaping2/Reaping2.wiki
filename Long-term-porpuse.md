@@ -34,11 +34,13 @@ animálni -> áron, hogy lehet shaderrel támogatni?
 * kicsi távolsági I
 * kicsi távolsági II
 * nagy (nagy darab, dagadt agyagbember, vagy akármi. Farkát csapkodó pöcsorrú láma)
+
 ### boltos:
 boltos = "öreg úr csillámpónis varázskalappal"
 pickupok = dolgok, amiket megvehetek
 room = falakon világítson fákja pl, legyen asztal, és sokpókháló, ötletek!
 dark matter (Sötét anyagból vásárlás. Kiesik az enemyből halálkor és fel kell venni X sec-en belül, vagy bebuktad.)
+
 ### láda:
 Amit kinyitok és kiesik valami (dark matter, loot).
 ### teleport:
