@@ -2,7 +2,8 @@ szürke árnyalatú ikonok (pistoly, benne gömb szürke)
 fal tipus: fa, tégla, ?
 # boarder:
 3 variácó legyen
-pálya anyag: fű, sivatagos, ötletek kellenek
+# pálya anyag: 
+fű, sivatagos, ötletek kellenek
 akadály: földből / falból tüskék / fűrész
 katonák vállai más színűek legyenek
 pickup konfigurálható szinezés:
