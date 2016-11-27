@@ -72,6 +72,7 @@ vállai más színűek legyenek
 ### víz:
 animálni -> áron, hogy lehet shaderrel támogatni?
 
+![](http://vignette4.wikia.nocookie.net/runescape2/images/d/df/Cabbage_teleport.gif/revision/latest?cb=20150613073519)
 ### teleport:
 * átmegy másik pályára és ekkor pálya ujragenerálása
 * minden, ami nálam van viszem magammal tovább
