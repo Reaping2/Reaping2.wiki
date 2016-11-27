@@ -1,12 +1,9 @@
 # MEDIA:
 ![](https://media.giphy.com/media/5wWf7HapUvpOumiXZRK/giphy.gif)
 
-### szürke árnyalat
-szürke árnyalatú ikonok (pistoly, benne gömb szürke)
+### szürke árnyalatú ikonok (pistolyon belül gömbös szürke árnyalat [így](https://drive.google.com/file/d/0BxK-fbAHek-bRFZVQjViQVRhRjQ/view?usp=sharing))
 
-![](https://drive.google.com/file/d/0BxK-fbAHek-bRFZVQjViQVRhRjQ/view?usp=sharing)
-
-### fal tipus: 
+### fal típus: 
 * fa
 * tégla
 * ?
