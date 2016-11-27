@@ -4,7 +4,7 @@
 ### szürke árnyalat
 szürke árnyalatú ikonok (pistoly, benne gömb szürke)
 
-![](https://drive.google.com/open?id=0BxK-fbAHek-bRFZVQjViQVRhRjQ)
+![](https://drive.google.com/file/d/0BxK-fbAHek-bRFZVQjViQVRhRjQ/view?usp=sharing)
 
 ### fal tipus: 
 * fa
