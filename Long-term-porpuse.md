@@ -1,3 +1,5 @@
+# MEDIA:
+
 ### szürke árnyalat
 szürke árnyalatú ikonok (pistoly, benne gömb szürke)
 
@@ -70,3 +72,6 @@ Valami alá be tudja bújni.
 
 ### room:
 Legyen 20 room.
+
+# DEV:
+
