@@ -28,6 +28,7 @@
 * ? 
 
 ### 5 féle ellenség:
+![](http://vignette1.wikia.nocookie.net/ajstories/images/3/34/Villain-zombie-enemy-game-character-sprite-sheet-sidescroller-limbo-stickman-game-asset-flying-flappy-animation-gui-mobile-games-gameart-game-art-590.gif/revision/latest?cb=20150817220438)
 * kicsi közelharcos I
 * kicsi közelharcos II
 * kicsi távolsági I
