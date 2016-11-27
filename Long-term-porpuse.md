@@ -4,7 +4,7 @@ szürke árnyalatú ikonok (pistoly, benne gömb szürke)
 fa, tégla, ?
 ### boarder:
 3 variácó legyen
-# pálya anyag: 
+### pálya anyag: 
 fű
 sivatagos
 ? ötletek kellenek
@@ -18,9 +18,13 @@ vállai más színűek legyenek
 * flash - kék - (majd használhatom)
 * health - zöld - (ideiglenesen hat)
 * csizma - sárga - (vélegesen hat - passive item)
+
 ### működjön multi playerben a játék
+
 ### gömb + fegyver + szines legyen -> DEV
+
 ### spanoláskor waypoint legyen
+
 ### víz:
 3 variácó legyen
 animálni -> áron, hogy lehet shaderrel támogatni?
