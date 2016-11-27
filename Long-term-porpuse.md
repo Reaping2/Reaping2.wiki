@@ -43,6 +43,7 @@
 
 ### láda:
 Amit kinyitok és kiesik valami (dark matter, loot).
+![](https://67.media.tumblr.com/6801c9a38f52122f1d5278eb05c3b707/tumblr_nusxcegHWE1udwnp5o1_400.gif)
 
 ### búvóhely:
 Valami alá be lehessen bújni.
