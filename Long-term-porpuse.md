@@ -1,4 +1,4 @@
-szürke árnyalatú ikonok (pistoly, benne gömb szürke)
+## szürke árnyalatú ikonok (pistoly, benne gömb szürke)
 fal tipus: fa, tégla, ?
 # boarder:
 3 variácó legyen
