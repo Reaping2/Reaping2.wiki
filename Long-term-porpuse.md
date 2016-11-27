@@ -9,7 +9,9 @@ szürke árnyalatú ikonok (pistoly, benne gömb szürke)
 * ?
 
 ### boarder:
-3 variácó legyen
+* 3 variácó legyen
+* ?
+* ?
 
 ### pálya anyag: 
 * fű
@@ -19,24 +21,11 @@ szürke árnyalatú ikonok (pistoly, benne gömb szürke)
 ### akadály:
 * hol -> földből / falból 
 * mi -> tüskék / fűrész 
-### katonák:
-vállai más színűek legyenek
-
-### pickup konfigurálható szinezés:
-* fegyver - piros
-* flash - kék - (majd használhatom)
-* health - zöld - (ideiglenesen hat)
-* csizma - sárga - (vélegesen hat - passive item)
-
-### működjön multi playerben a játék
-
-### gömb + fegyver + szines legyen -> DEV
-
-### spanoláskor waypoint legyen
 
 ### víz:
-3 variácó legyen
-animálni -> áron, hogy lehet shaderrel támogatni?
+* 3 variácó legyen
+* ?
+* ? 
 
 ### 5 féle ellenség:
 * kicsi közelharcos I
@@ -54,8 +43,34 @@ animálni -> áron, hogy lehet shaderrel támogatni?
 ### láda:
 Amit kinyitok és kiesik valami (dark matter, loot).
 
+### búvóhely:
+Valami alá be lehessen bújni.
+
+### room:
+Legyen 20 room.
+
+# DEV:
+
+### katonák:
+vállai más színűek legyenek
+
+### pickup konfigurálható szinezés:
+* fegyver - piros
+* flash - kék - (majd használhatom)
+* health - zöld - (ideiglenesen hat)
+* csizma - sárga - (vélegesen hat - passive item)
+
+### működjön multi playerben a játék
+
+### gömb + fegyver + szines legyen -> DEV
+
+### spanoláskor waypoint legyen
+
+### víz:
+animálni -> áron, hogy lehet shaderrel támogatni?
+
 ### teleport:
-* átmeegy másik pályára és ekkor pálya ujragenerálása
+* átmegy másik pályára és ekkor pálya ujragenerálása
 * minden, ami nálam van viszem magammal tovább
 
 ### fegyverek használata:
@@ -66,12 +81,3 @@ Több item legyen a játékosnál és tudjon váltogatni köztük.
 
 ### töltény:
 Véges mennyiségű lövedéket tartalmazzon a fegyver.
-
-### búvóhely:
-Valami alá be tudja bújni.
-
-### room:
-Legyen 20 room.
-
-# DEV:
-
