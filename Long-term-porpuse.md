@@ -2,7 +2,7 @@
 
 ### szürke árnyalat
 szürke árnyalatú ikonok (pistoly, benne gömb szürke)
-![(c:\Users\kvakmama\Pictures\shotgun.PNG )]
+![(c:\Users\kvakmama\Pictures\shotgun.PNG)]
 
 ### fal tipus: 
 * fa
