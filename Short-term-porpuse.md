@@ -11,29 +11,27 @@ Valamint itt 3 dolog is. De nálunk színezve lesz a kör mögöttük:
 https://youtu.be/R0oD9YPxoD4?list=PLEgSZMy-H9QtgUa_4Bperi_kpRx0p5lG7&t=968
 
 ### fal típus: 
-* fa ![](http://modhomm3.free.fr/object/wtrees02.gif)
-* kő 
-* ?
+* fa (100x100) (lehet egy 50x50 is) ![](http://modhomm3.free.fr/object/wtrees02.gif) [katt](https://drive.google.com/open?id=0B6OYbOQ2zIrkN3U5WEJJTTRVVHc))
+* kő (100x100) (50x50) ![](http://modhomm3.free.fr/object/wwrock2.gif) [katt](https://drive.google.com/open?id=0B6OYbOQ2zIrkTmo4S2FJN1RoWm8))
+* meg még egy dologot kitalálni.
 
 ### border:
-* 3 variácó legyen
-* ?
-* ?
+* fa border 3 variáció
+* kő border 3 variáció
+* még egy cucc
 
 ### pálya anyag: 
-* fű
-* sivatagos
-* kő
-* télen havas
+* fű + border
+* salak + border
 
 ### akadály:
 * hol -> földből / falból 
-* mi -> tüskék / fűrész 
+* mi -> tüskék / fűrész, lövedék
 
 ### víz:
 * 3 variácó legyen
-* ?
-* ? 
+* külső border
+* belső border
 
 ### 5 féle ellenség:
 * kicsi közelharcos I
@@ -45,17 +43,17 @@ https://youtu.be/R0oD9YPxoD4?list=PLEgSZMy-H9QtgUa_4Bperi_kpRx0p5lG7&t=968
 
 ### boltos:
 * boltos = "öreg úr csillámpónis varázskalappal"
-* pickupok = dolgok, amiket megvehetek
+* pickupok = dolgok, amiket megvehetnek (ezek nagyrészt a sima pickupok, csak fizetősek lesznek)
 * room = falakon világítson fákja pl, legyen asztal, és sokpókháló, ötletek!
 * dark matter (Sötét anyagból vásárlás. Kiesik az enemyből halálkor és fel kell venni X sec-en belül, vagy bebuktad.)
 
 ### láda:
-Amit kinyitok és kiesik valami, avagy nem :) (dark matter, loot).
+Amit kinyitok és kiesik valami, avagy nem :) (dark matter, loot). (nem kell feltétlen ládának lennie)
 
 ![](https://67.media.tumblr.com/6801c9a38f52122f1d5278eb05c3b707/tumblr_nusxcegHWE1udwnp5o1_400.gif)
 
 ### búvóhely:
-Valami alá be lehessen bújni.
+Valami alá be lehessen bújni. (egy tető, vagy valami ami elfed)
 
 ### room:
 Legyen 20 room.
@@ -73,8 +71,11 @@ vállai más színűek legyenek
 * csizma - sárga - (vélegesen hat - passive item)
 
 ### működjön multi playerben a játék
+* külön szálon network
+* autoid stimmel
 
-### a szürke árnyalatú fegyver majd szines legyen -> DEV
+### a szürke árnyalatú fegyver majd szines legyen
+* meg kell oldani a szép animálást, meg hogy színes legyen fegyverek satöbbi alatt a dolog
 
 ### spanoláskor waypoint legyen
 
@@ -96,3 +97,10 @@ Több item legyen a játékosnál és tudjon váltogatni köztük.
 ### töltény:
 Véges mennyiségű lövedéket tartalmazzon a fegyver.
 ![](http://iruntheinternet.com/lulzdump/images/grumpy-cat-firing-gun-paintball-sad-cat-14159035641.gif?id=)
+
+### 20 room:
+* editoros támogatás - new room szépen, entrance-ok könnyen.
+
+### Enemy:
+* scriptelhető ai
+* elérhető collision API-k.
