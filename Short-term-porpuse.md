@@ -16,7 +16,8 @@
 ### pálya anyag: 
 * fű
 * sivatagos
-* ?
+* kő
+* télen havas
 
 ### akadály:
 * hol -> földből / falból 
