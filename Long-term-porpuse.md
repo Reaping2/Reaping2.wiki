@@ -8,7 +8,7 @@
 * tégla
 * ?
 
-### boarder:
+### border:
 * 3 variácó legyen
 * ?
 * ?
