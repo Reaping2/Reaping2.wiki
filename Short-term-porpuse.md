@@ -2,10 +2,17 @@
 ![](https://media.giphy.com/media/5wWf7HapUvpOumiXZRK/giphy.gif)
 
 ### szürke árnyalatú ikonok (pisztolyon belül gömbös szürke árnyalat: [katt](https://drive.google.com/file/d/0BxK-fbAHek-bRFZVQjViQVRhRjQ/view?usp=sharing))
+Tehát külön kell egy kis szürkeárnyalatos gömb. Amit majd Növesztgetünk, meg átszínezünk annak megfelelően hogy mi lesz rajta. Ez a gömb vagy bármi ne legyen egy ikonon sem a tárgy mögé téve. Tehát elég magában megrajzolni egy pisztolyt meg egy páncélt, majd mögé lesz rakva a "gömb". Ahogy itt van a fekete kör az uzi mögött. És kb. így is lesz animálva:
+
+https://youtu.be/R0oD9YPxoD4?list=PLEgSZMy-H9QtgUa_4Bperi_kpRx0p5lG7&t=672
+
+Valamint itt 3 dolog is. De nálunk színezve lesz a kör mögöttük:
+
+https://youtu.be/R0oD9YPxoD4?list=PLEgSZMy-H9QtgUa_4Bperi_kpRx0p5lG7&t=968
 
 ### fal típus: 
-* fa
-* tégla
+* fa ![](http://modhomm3.free.fr/object/wtrees02.gif)
+* kő 
 * ?
 
 ### border:
