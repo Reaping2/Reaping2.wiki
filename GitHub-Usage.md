@@ -3,22 +3,30 @@ next-next-...-next
 
 **Git CMD** -t elindítjuk.
 
-GitHub oldalon: ### https://github.com/kvakmama/Reaping2
-1.
-Capture1
+GitHub oldalon: https://github.com/kvakmama/Reaping2
+
 "**Code**" fület megnyitjuk.
+
 Leágazunk: Jobb felül **Fork** -ra rákattintunk.
-2.
+
 "**Clone or download**" gombot megnyomjuk és a linket bemásoljuk CMD-be.
+
 **CMD**-ben következő parancsokat futtatjuk:
+
 Belépünk a Reaping könyvtárba: **cd d:\Reaping2\KvakmamaReaping2\**
-d:\Reaping2\KvakmamaReaping2>**git clone https://github.com/kvakmama/Reaping2.git**
+
+Lemásoljuk a Reapinget a gépünkre: **d:\Reaping2\KvakmamaReaping2>git clone https://github.com/kvakmama/Reaping2.git**
+
 **git** paranccsal kilistázhatjuk a Git helpjét.
 Belépünk a Reaping2 könyvtárba: **cd Reaping2**
-Most hozzáadjuk a főrepositorit: **git remote add upstream https://github.com/Reaping2/Reaping2.git**
-Git státuszát tudjuk lekérdezni: **git status** Mikor egy fájlt módosítunk/törlünk/mozgatunk, vagy új fájlt mentünk a repóba akkor a státusz lekérdezésekor látjuk mik a változások. Ezeket kell majd becommitolni és bepusholni a főrepóba.
 
-Példa új és módosult fájlokra, amiket épp módosítottam:
+Most hozzáadjuk a főrepositorit: **git remote add upstream https://github.com/Reaping2/Reaping2.git**
+
+Git státuszát tudjuk lekérdezni: **git status** 
+
+Mikor egy fájlt módosítunk/törlünk/mozgatunk, vagy új fájlt mentünk a repóba akkor a státusz lekérdezésekor látjuk mik a változások. Ezeket kell majd becommitolni és bepusholni a főrepóba.
+
+### Példa új és módosult fájlokra, amiket épp módosítottam:
 
 RUN/DATA mappában vannak a képek a játékhoz.
 
@@ -63,7 +71,8 @@ Ha a run/data könyvtárban lévő összes dolgot be akarom majd pusholni, akkor
 
 Majd lekérdezem a git státuszát:
 
-d:\Reaping2\KvakmamaReaping2\Reaping2>git status
+**d:\Reaping2\KvakmamaReaping2\Reaping2>git status**
+
 On branch master
 Your branch is up-to-date with 'origin/master'.
 Changes to be committed:
@@ -104,6 +113,7 @@ Untracked files:
 Majd becommitolom. Ekkor mindíg írni kell egy commit messaget, amiben röviden le van írva mit tartalmaz ez a commit.
 
 **d:\Reaping2\KvakmamaReaping2\Reaping2>git commit -m "Added waypoint"**
+
 [master 828ede4] Added waypoint
  3 files changed, 18 insertions(+), 23 deletions(-)
  rewrite run/data/sprites/end.json (72%)
@@ -111,7 +121,8 @@ Majd becommitolom. Ekkor mindíg írni kell egy commit messaget, amiben röviden
 
 Utolsó előtti lépés, pedig a push. Ekkor már a főrepóban is bent lesz a változtatásunk. Ilyenkor kérni fog user/password-ot.
 
-d:\Reaping2\KvakmamaReaping2\Reaping2>git push
+**d:\Reaping2\KvakmamaReaping2\Reaping2>git push**
+
 Logon failed, use ctrl+c to cancel basic credential prompt.
 Username for 'https://github.com/': kvakmama
 Password for 'https://kvakmama@github.com/':
@@ -126,7 +137,7 @@ To https://github.com/kvakmama/Reaping2.git
 
 Utolsó lépés:
 
-https://github.com/kvakmama/Reaping2 oldalon nyomunk egy "create new pull request" -et. 
+**https://github.com/kvakmama/Reaping2** oldalon nyomunk egy "create new pull request" -et.
 Ekkor kérelmet nyújtunk be, hogy a változtatásom bekerüljön a központi repóba. Review után pedig, aki review-zta bemergeli az egész változtatást.
  
 
