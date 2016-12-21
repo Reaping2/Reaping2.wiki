@@ -11,18 +11,18 @@ Valamint itt 3 dolog is. De nálunk színezve lesz a kör mögöttük:
 https://youtu.be/R0oD9YPxoD4?list=PLEgSZMy-H9QtgUa_4Bperi_kpRx0p5lG7&t=968
 
 ### fal típus: 
-* fa (100x100) (lehet egy 50x50 is) ![](http://modhomm3.free.fr/object/wtrees02.gif) [katt](https://drive.google.com/open?id=0B6OYbOQ2zIrkN3U5WEJJTTRVVHc))
-* kő (100x100) (50x50) ![](http://modhomm3.free.fr/object/wwrock2.gif) [katt](https://drive.google.com/open?id=0B6OYbOQ2zIrkTmo4S2FJN1RoWm8))
+* **_[ready]fa (100x100)_** (lehet egy 50x50 is) ![](http://modhomm3.free.fr/object/wtrees02.gif) [katt](https://drive.google.com/open?id=0B6OYbOQ2zIrkN3U5WEJJTTRVVHc))
+* **_[ready]kő (100x100) (50x50)_** ![](http://modhomm3.free.fr/object/wwrock2.gif) [katt](https://drive.google.com/open?id=0B6OYbOQ2zIrkTmo4S2FJN1RoWm8))
 * meg még egy dologot kitalálni.
 
 ### border:
 * fa border 3 variáció
-* kő border 3 variáció
+* **_[ready]kő border 3 variáció_**
 * még egy cucc
 
 ### pálya anyag: 
-* fű + border
-* salak + border
+* **_[ready]fű + border_**
+* **_[ready]salak + border_**
 
 ### akadály:
 * hol -> földből / falból 
