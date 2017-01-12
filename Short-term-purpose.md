@@ -75,7 +75,7 @@ vállai más színűek legyenek
 * autoid stimmel
 
 ### a szürke árnyalatú fegyver majd szines legyen
-* meg kell oldani a szép animálást, meg hogy színes legyen fegyverek satöbbi alatt a dolog
+* **_[ready]scriptelhető ai_**
 
 ### spanoláskor waypoint legyen
 
@@ -102,5 +102,5 @@ Véges mennyiségű lövedéket tartalmazzon a fegyver.
 * editoros támogatás - new room szépen, entrance-ok könnyen.
 
 ### Enemy:
-* scriptelhető ai
-* elérhető collision API-k.
+* **_[ready]scriptelhető ai_**
+* **_[ready]elérhető collision API-k._**
