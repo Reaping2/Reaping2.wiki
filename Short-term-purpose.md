@@ -75,7 +75,7 @@ vállai más színűek legyenek
 * autoid stimmel
 
 ### a szürke árnyalatú fegyver majd szines legyen
-* **_[ready]scriptelhető ai_**
+* **_[ready]állítható árnyalat a fegyver mögött_**
 
 ### spanoláskor waypoint legyen
 
