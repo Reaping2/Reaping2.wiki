@@ -74,3 +74,68 @@ itt kell meghatározni pl. a kép/animációs kocka méreteit, hány kocka van
 
 ### name
 egyedi azonosító, amivel később tudunk erre a sprite-ra hivatkozni.
+
+## actors
+Az actorsba kerül minden fizikai dolog leírásra a játékban. Egy lény, egy tárgy, háttér bármi amit látunk, él vagy mozog. Egy mappán belül háromféle leíró json file lehet.
+### actor leíró
+Az actor leíró _a.json végű. Ez írja le, hogy egy entitás hogyan viselkedik, mik a tulajdonságai. Eszik-e vagy isszák.
+
+    [
+        {
+            "name":"rogue_grass200",
+            "components":
+            [
+                {"name":"position_component"},
+                {"name":"renderable_component",
+                    "set":[{"layer":"background", "receive_blood": 1, "receive_shadow": 1}]
+                },
+                {"name":"collision_component",
+                    "set":[{"class":"no_collision", "radius":200}]
+                }
+            ]
+        }
+    ]
+
+ - "name" - egyedi azonosító az actorhoz. A vele megegyező nevű sprite-okkal köti össze az actort.
+ - "components" - attól függően fog viselkedni egy aktor, hogy milyen komponensek kerülnek bele. (bővebben a komponensekről később)
+ 
+### actor recognizer leíró
+ A _r.json végű fájlok. Recognizer-ek és rendererek egy aktorhoz. Ez határozza meg, Hogy mikor melyik sprite legyen kirajolva egy aktorhoz.
+ Mozgás közben a mozgás animáció, álláskor az idle. Ha meghal akkor a halál. Különböző recognizerek - ezek ismerik fel, hogy épp mit csinál egy aktor, és különböző renderer-ek  vannak.- ezek rajzolják ki.
+ 
+     [
+        {
+            "name":"skull",
+            "recognizers":
+            [
+                {"recognizer":"death",
+                    "renderer":"death"},
+                {"recognizer":"idle",
+                    "renderer":"idle"},
+                {"recognizer":"move",
+                    "renderer":"move"}
+            ],
+            "type":"recognizer_desc"
+        }
+     ]
+     
+- "name" - egyedi azonosító az actorhoz. Ez köti össze a recognizer leírót az aktorral.
+- "recognizers" - felsorolhatóak a recognizer-renderer párok
+- "type" - engine-nek kell, hogy rájöjjön, hogy ez egy recognizer leíró, és ne a nevezéktanból kelljen kitalálnia
+
+### editor target
+A _t.json végű fájlok. Ha szeretnénk, hogy editorban is látszódjon az actor, fel kell venni egy ilyen file-t is. Leírása a README.txt-ben található az editor_targets mappában.
+
+    [
+        {
+            "target_name": "wall_target" ,
+            "name": "skull" ,
+            "setters":
+            {
+                "cursor_id": "skull" ,
+                "actor_id": "skull"
+            },
+            "type":"target_desc"
+        }
+    ]
+
