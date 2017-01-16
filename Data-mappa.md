@@ -27,8 +27,50 @@ Az actors mappa nevezéktana. actors/rogue rendezve van jelenleg.
 - elnevezési szabályok mint a sprites-nál, a végén **"\_r"** pl. grass200_r.json
 
 ### editor target
-- elnevezési szabályok mint a sprites-nál, a végén **"\_t"** pl. grass200_r.json
+- elnevezési szabályok mint a sprites-nál, a végén **"\_t"** pl. grass200_t.json
 
 ### mappák
 - ha van értelme kövesse a sprites mappa szerkezetét pl. falak, hátterek, egyszerű tárgyak
 - minden önálló egység legyen külön mappában/almappában pl. actors/rogue/foregrounds/tree/
+
+# content mi micsoda
+## sprites
+Ide kerül be a nyers content png formájában. Minden png-hez egy json leíró fájl, ami megmondja az engine-nek, hogy hogyan értelmezze a kapott képet.
+Egy png tartalmazhat több sprite-ot, több animációs fázist is.
+
+    [
+        {
+            "texture_path":"waypoint_off.png",
+            "actor_visuals":
+            [{
+                "animations" : 
+                [{
+                    "w" : 200,
+                    "h" : 200,
+                    "name" : "body_idle",
+                    "phases":[{"x":0,"y":0}],
+                    "scale" : 2.5,
+                    "secs_to_end" : 0.55
+                }], "name" : "end"
+            }]
+        }
+    ]
+
+ahol:
+### texture_path
+a leírni kívánt png
+
+### actor_visuals
+minden további információ
+
+### animations
+itt kell meghatározni pl. a kép/animációs kocka méreteit, hány kocka van
+- "w" - szélesség
+- "h" - magasság
+- "name" - animáció neve - később a recognizerek és rendererek ezeket rajzolják ki
+- "phases" - egy vagy több animációs képkocka bal felső sarka
+- "scale" - az actor ütközési méretéhez viszonyított szorzó. (egy pók lábai nem ütköznek csak a teste. a teste 50x50 míg az egész kép 100x100 akkor ez a szorzó x2)
+- "secs_to_end" - az összes képkocka lejátszásának hossza másodpercben
+
+### name
+egyedi azonosító, amivel később tudunk erre a sprite-ra hivatkozni.
