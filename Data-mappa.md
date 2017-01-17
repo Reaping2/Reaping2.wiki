@@ -16,6 +16,7 @@ Jelenleg a sprites/rogue mappa rendezve van.
 
 ### mappák
 - minden önálló egység kerüljön mappába/almappába. pl. sprites/rogue/walls/ore/ore_wall50/ és sprites/rogue/walls/ore/ore_wall100/
+- többesszámot csak gyűjtőmappákban
 
 ## actors
 Az actors mappa nevezéktana. actors/rogue rendezve van jelenleg.
@@ -32,6 +33,21 @@ Az actors mappa nevezéktana. actors/rogue rendezve van jelenleg.
 ### mappák
 - ha van értelme kövesse a sprites mappa szerkezetét pl. falak, hátterek, egyszerű tárgyak
 - minden önálló egység legyen külön mappában/almappában pl. actors/rogue/foregrounds/tree/
+
+## special
+- a borderek speciális nevezéktannal rendelkeznek. minden entitásnak - általában falak - lehet speciálisan külső és/vagy belső bordere.
+- külső borderekre
+    - _top_outer_border.png
+    - _right_outer_border.png
+    - _bottom_outer_border.png
+    - _left_outer_border.png
+- külső sarokpontok
+    - _topright_outer_border.png    
+    - _bottomright_outer_border.png
+    - _bottomleft_outer_border.png
+    - _topleft_outer_border.png
+- belső borderek _outer_ kulcsszó nélkül pl. wall_top_border.png
+- ha egy elemből több variácót szeretnél engine támogatással, akkor az első neve maradjon a szokásos, a többi mögé még egy \_1 \_2 satöbbi kerülhet pl. wall_left_border.png, wall_left_border_1.png, wall_left_border_2.png (3 különböző variáció)
 
 # content mi micsoda
 ## sprites
