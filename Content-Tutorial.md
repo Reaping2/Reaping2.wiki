@@ -142,15 +142,65 @@ Tulajdonképpen erre nem lenne szükség, ha droidok lennétek, és nem emberi l
 ## Animációs aktor hozzáadása
 Teljesen hasonló a fentihez, úgyhogy engedd meg, hogy a mostani contentből hozzak elérési utat, és had emeljek onnét ki idetartozó részt! Ha hasonlót szeretnél hozzáadni, akkor ollózd össze nyugodtan már létezőkből te is!
 ### sprite és png
-Tulajdonképpen csak ez más! a run/data/sprites/rogue/creeps/skull alatt találsz egy jó példát!
+Tulajdonképpen csak ez más! a run/data/sprites/rogue/creeps/skull alatt találsz egy jó példát! skull_move.png:
 
 ![](https://github.com/HalalUr/Reaping2/blob/master/run/data/sprites/rogue/creeps/skull/skull_move.png?raw=true)
 
 Ez egy hosszú animációs "csík". Nem kell egymás mellé raknod, teheted több sorba is. 2k-nál ne legyél szélesebb!
+Azonban ügyelj rá, hogy minden képkocka mérete megegyezzen! skull_s.json-ből a releváns:
 
+    [
+        {
+          "actor_visuals" : [
+             {
+                "animations" : [
+                   {
 
+...
 
+                      "name" : "body_idle",
+                      "phases" : [
+                         {"x" : 0,"y" : 0},
+                         {"x" : 100,"y" : 0},
+                         {"x" : 200,"y" : 0},
+                         {"x" : 300,"y" : 0},
+                         {"x" : 400,"y" : 0},
+                         {"x" : 500,"y" : 0},
+                         {"x" : 600,"y" : 0},
+                         {"x" : 700,"y" : 0},
+                         {"x" : 800,"y" : 0},
+                         {"x" : 900,"y" : 0},
+                         {"x" : 1000,"y" : 0},
+                         {"x" : 1100,"y" : 0},
+                         {"x" : 1200,"y" : 0},
+                         {"x" : 1300,"y" : 0}
+                         ],
+                      "scale" : 3.0,
+                      "w" : 100,
+                      "h" : 100,
+                      "secs_to_end" : 1 
+                   }
+                ],
+                "name" : "skull"
+             }
+          ],
+          "texture_path" : "skull_move.png"
 
+...
+
+        }
+       
+    ]
+Itt látod, hogy ez a koponya body_idle-ben is "repül" úgyhogy meg kell adni az összes animációs fázis bal felső sarkát. És egy képkocka méretét! 100x100 és az animációs fázisok egymást követik jobbra, úgyhogy 0,0 100,0 200,0 és így tovább.
+Érdekesség: "scale": 3.0 -ra van állítva, mert neki az "ütközési" mérete kicsi (szárnyait nem szeretnénk hogy ütközzön) data\actors\rogue\creeps\skull\skull_a.json -ból:
+
+            {"name":"collision_component",
+                "set":[{"class":"creep", "radius":30}]
+            }, 
+
+30x30. Ezt felszorzod 3-mal, és egy olyan 90x90-es méret ki is jön. Így nagyjából a feje fog ütközni. és a sprite amit kirajzol az ütközéshez képest középpontosan fel lesz nagyítva a 30x30 háromszorosára.
+
+Animációt bármire tehetsz gyakorlatilag. Falra ellenségre, vízre mindenre!
 
 # Editor
 Minden adott, már csak le kell raknod az aktort, és nézni a csodát. Ehhez először is update_data.bat-ot indítsd el. Ez lefrissíti a data.pkg fájlt a data mappa alapján. (betömöríti oda a data mappát). Erre MINDEN módosítás után szükség van. M.I.N.D.E.N. módosítás után.
