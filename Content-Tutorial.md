@@ -18,6 +18,8 @@ Kép megvan, most mi jön?
 ### Sprite-ot csinál
 Következő lépés, hogy egy leíró fájlt készítesz hozzá! Ne rémülj, meg ezt az esetek döntő többségében odacopyzod valahonnét, és azt a pár releváns adatot átírod! Ugyanabba a mappába a következőt teszed:
 - Készítesz egy blue_grass200_s.json (s mint sprite) fájlt, aminek a tartalma:
+
+
     [
         {
             "texture_path":"blue_grass200.png",
@@ -35,6 +37,7 @@ Következő lépés, hogy egy leíró fájlt készítesz hozzá! Ne rémülj, me
         }
     ]
 
+
 Emlékeztetőül, erről egy bővebb leírás található: [Data mappa](https://github.com/Reaping2/Reaping2/wiki/Data-mappa) Most csak a minimális technikai részletekre szorítkoznék.
 - "texture_path" legyen a blue_grass200.png neve.
 - "animations" roppant egyszerű lesz, mert csak egy animációs fázis van, és buta is a fű mert csak úgy áll egy helyben és nem csinál semmit. Ezért:
@@ -49,6 +52,8 @@ Emlékeztetőül, erről egy bővebb leírás található: [Data mappa](https://
 Ez egy izgalmas rész, a lehetőségeid itt eléggé robbanásszerűen megnőnek, de te ezzel mit se törődj, mert itt is a copyzást javaslom. Átírni viszont jóval kevesebb részt kell majd, ha jól copyzol! Külön leírás fog szólni arról, hogy itt mily csodás dolgokra nyílik lehetőséged később. De nem most!
 - készítesz egy mappát az actornak data/actors/tutorial/blue_grass200
 - ebben fogsz ezentúl dolgozni. készíts egy blue_grass200_a.json fájlt. (a mint actor.)
+
+
     [
         {
             "name":"rogue_grass200",
@@ -64,6 +69,8 @@ Ez egy izgalmas rész, a lehetőségeid itt eléggé robbanásszerűen megnőnek
             ]
         }
     ]
+
+
 - "name" a sprite-od ID-je, azaz: blue_grass200. (ez valójában az actorod id-je, és a sprite id-je kell, hogy ezzel megegyezzen, de mi volt előbb a tyúk vagy a tojás?)
 - "components" ide kerülhet mindenféle dolog amit az actor művelni tud. De nekünk buta aktor kell úgyhogy:
  - "name":"position_component" mert szeretnénk, hogy legyen pozíciója a térképen. Koordinátái konkrétan.
