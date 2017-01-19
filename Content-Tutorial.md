@@ -20,22 +20,22 @@ Következő lépés, hogy egy leíró fájlt készítesz hozzá! Ne rémülj, me
 - Készítesz egy blue_grass200_s.json (s mint sprite) fájlt, aminek a tartalma:
 
 
-    [
-        {
-            "texture_path":"blue_grass200.png",
-            "actor_visuals":
-            [{
-                "animations" : 
+        [
+            {
+                "texture_path":"blue_grass200.png",
+                "actor_visuals":
                 [{
-                    "w" : 200,
-                    "h" : 200,
-                    "name" : "body_idle",
-                    "phases":[{"x":0,"y":0}],
-                    "scale" : 1.0
-                }], "name" : "blue_grass200"
-            }]
-        }
-    ]
+                    "animations" : 
+                    [{
+                        "w" : 200,
+                        "h" : 200,
+                        "name" : "body_idle",
+                        "phases":[{"x":0,"y":0}],
+                        "scale" : 1.0
+                    }], "name" : "blue_grass200"
+                }]
+            }
+        ]
 
 
 Emlékeztetőül, erről egy bővebb leírás található: [Data mappa](https://github.com/Reaping2/Reaping2/wiki/Data-mappa) Most csak a minimális technikai részletekre szorítkoznék.
@@ -54,21 +54,21 @@ Ez egy izgalmas rész, a lehetőségeid itt eléggé robbanásszerűen megnőnek
 - ebben fogsz ezentúl dolgozni. készíts egy blue_grass200_a.json fájlt. (a mint actor.)
 
 
-    [
-        {
-            "name":"rogue_grass200",
-            "components":
-            [
-                {"name":"position_component"},
-                {"name":"renderable_component",
-                    "set":[{"layer":"background", "receive_blood": 1, "receive_shadow": 1}]
-                },
-                {"name":"collision_component",
-                    "set":[{"class":"no_collision", "radius":200}]
-                }
-            ]
-        }
-    ]
+        [
+            {
+                "name":blue_grass200",
+                "components":
+                [
+                    {"name":"position_component"},
+                    {"name":"renderable_component",
+                        "set":[{"layer":"background", "receive_blood": 1, "receive_shadow": 1}]
+                    },
+                    {"name":"collision_component",
+                        "set":[{"class":"no_collision", "radius":200}]
+                    }
+                ]
+            }
+        ]
 
 
 - "name" a sprite-od ID-je, azaz: blue_grass200. (ez valójában az actorod id-je, és a sprite id-je kell, hogy ezzel megegyezzen, de mi volt előbb a tyúk vagy a tojás?)
