@@ -82,3 +82,20 @@ Ez egy izgalmas rész, a lehetőségeid itt eléggé robbanásszerűen megnőnek
   - "class":"no_collision" hát sehogy :)
   - "radius":200 ez az "ütközési" mérete az actornak. Ez a méret van beszorozva a scale-lel a sprite-ból, és így jön ki a végén a valós méret. Erre figyelj, mert ezt át kell írnod, ha nem 200x200-as a képed!
 
+### recognizer
+Majdnem ott vagyunk. A rendszer úgy működik, hogy érti, hogy aktor, meg érti hogy sprite. Látja a png-t, és ezeknek örül. De kirajzolni ennyiből még nem fogja! Roppant egyszerű oka van, azért nem, hogy az actorod tudjon különböző mozgásokat végezni. Meghalni, futni, állni, énekelni, cincogni, vagy bármi extrém perverz dolgot ügyködni, amire gondolni sem merek de Csilla vagy Hellx vagy Sin már rég megszülte éjsötét lélekbugyrában.
+Ez az aktor viszont buta!
+
+        [
+            {
+                "name":"blue_grass200",
+                "recognizers":
+                [
+                    {"recognizer":"idle",
+                        "renderer":"idle"}
+                ],
+                "type":"recognizer_desc"
+            }
+        ]
+
+- "name" a szokásos. az actor ID-je
