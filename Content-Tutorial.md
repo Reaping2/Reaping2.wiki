@@ -1,6 +1,15 @@
 # Miről szól
 Az alábbiakban lépésről lépésre megtudhatod az alapjait annak, hogyan adj hozzá új content-et a játékhoz. A grafikusok már most imádják, pedig még el sem olvasták. Te is szeretni fogod. YES YOU! Részletes leírást később készítek arról, hogy konkrétan milyen komponenseket és paramétereket állíthatsz még be. Itt tényleg bevezető jelleggel, hogy gyorsan tudj kipróbálni valami újat. Ugorjunk hát neki!
 
+# Easy way
+A legegyszerűbb, ha átírsz valami létező dolgot ésszerűen. Felülcsapsz valamit ami már eleve ott van. Egy régi falat, vagy egy régi hátteret. 
+
+# Level 2
+De néha ennél többre vágysz. Lehet, hogy a fal 100x100-as de te egy 150x150-eset szeretnél kipróbálni! Még ekkor is felülcsaphatod, és ésszerűen átírod a sprite leírót (lásd lent) "w":150 "h":150, meg az actor leírot (lásd lent) hogy a collision_component radius legyen 150.
+
+# Ultimate
+Mert nagy király vagy. Te szeretnéd megtartani az eddigi dolgokat, és kiegészíteni a tiéddel. Ezzel segítesz a legtöbbet, mert akkor nem nekem kell beraknom majd később, hanem már te berakod a contentbe. Ez a dolog könnyebb mint gondolnád! Leírva viszont ordas nagy szopásnak néz ki. De higgy nekem, 2-3 alkalom után ez egy rutinszerű művelet lesz!
+
 # Esetek
 Vegyünk sorra néhány egyszerű előforduló esetet!
 
@@ -56,7 +65,7 @@ Ez egy izgalmas rész, a lehetőségeid itt eléggé robbanásszerűen megnőnek
 
         [
             {
-                "name":blue_grass200",
+                "name":"blue_grass200",
                 "components":
                 [
                     {"name":"position_component"},
@@ -129,3 +138,29 @@ Tulajdonképpen erre nem lenne szükség, ha droidok lennétek, és nem emberi l
   - "actor_id": "blue_grass200" - amikor leteszed ezt az aktort fogja letenni. Pont a blue_grass200 kell.
  - "type":"target_desc" technikai infó, ez mindig legyen itt.
 
+# Editor
+Minden adott, már csak le kell raknod az aktort, és nézni a csodát. Ehhez először is update_data.bat-ot indítsd el. Ez lefrissíti a data.pkg fájlt a data mappa alapján. (betömöríti oda a data mappát). Erre MINDEN módosítás után szükség van. M.I.N.D.E.N. módosítás után.
+
+- Futtasd le update_data.bat
+- Indítsd el a main.exe-t és választ ki az Editor-t!
+- Válaszd ki grafics_test. (ilyen szó amúgy nincs a valóságban!)
+
+Editorban vagy.
+- "m" betű a nagy menüt előhozza
+- "actors" actorokkal ügyködhetsz. nyomj hát rá!
+- "target" bejutsz a target választó menübe
+- "mapitem" ide kerül a wall_target típusú target.
+- ha mindent jól csináltál itt fogod megtalálni az actorodat! (nagy valószínűséggel nem csináltál jól mindent. ezt a json dolgot meg kell ám szokni!)
+- válasd ki az actort vagy kérj segítségt slack-ken, ha elakadtál, és feladnád épp
+- nyomd meg a "space" billentyűt
+- rakd le az aktort párszor.
+- majd "m" és "save"
+- kilépsz, update_data.bat és kipróbálod
+
+# Kipróbálod
+- update_data.bat <<< nem felejtetted el.
+- main.exe
+- START-> READY-> Free for all-> grafics_test-> Play
+- és voila!
+
+ENNYIRE EGYSZERŰ
