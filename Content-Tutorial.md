@@ -1,5 +1,7 @@
 # Miről szól
-Az alábbiakban lépésről lépésre megtudhatod az alapjait annak, hogyan adj hozzá új content-et a játékhoz. A grafikusok már most imádják, pedig még el sem olvasták. Te is szeretni fogod. YES YOU! Részletes leírást később készítek arról, hogy konkrétan milyen komponenseket és paramétereket állíthatsz még be. Itt tényleg bevezető jelleggel, hogy gyorsan tudj kipróbálni valami újat. Hogy hatékonyan tudj haladni, javaslom nyisd meg a data mappátés kövesd az itt leírtakat benne! Ugorjunk hát neki!
+Mielőtt nekiugrasz ennek a tutorialnak erősen javasolt ennek az oldalnak az elolvasása: [Data mappa](https://github.com/Reaping2/Reaping2/wiki/Data-mappa)!
+
+Az alábbiakban lépésről lépésre megtudhatod az alapjait annak, hogyan adj hozzá új content-et a játékhoz. A grafikusok már most imádják, pedig még el sem olvasták. Te is szeretni fogod. YES YOU! Részletes leírást később készítek arról, hogy konkrétan milyen komponenseket és paramétereket állíthatsz még be. Itt tényleg bevezető jelleggel, hogy gyorsan tudj kipróbálni valami újat. Hogy hatékonyan tudj haladni, javaslom nyisd meg a data mappádat a játék mellett, és kövesd az itt leírtakat benne! Ugorjunk hát neki!
 
 # Easy way
 A legegyszerűbb, ha átírsz valami létező dolgot ésszerűen. Felülcsapsz valamit ami már eleve ott van. Egy régi falat, vagy egy régi hátteret. 
