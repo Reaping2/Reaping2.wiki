@@ -13,7 +13,7 @@ Mert nagy király vagy. Te szeretnéd megtartani az eddigi dolgokat, és kiegés
 # Esetek
 Vegyünk sorra néhány egyszerű előforduló esetet!
 
-## Háttér hozzáadása
+## Háttér hozzáadása (eset I.)
 Ezt az esetet megtalálod a data/sprites/tutorial és a data/actors/tutorial alatt
 ### Megrajzol
 Szeretnél füvet rajzolni, mert van aki ilyet RAJZOL.
@@ -26,7 +26,7 @@ Hopsz kék lett maradhat? Igen mert senki nem mondta, hogy zöld füvet kell raj
 Kép megvan, most mi jön?
 
 ### Sprite-ot csinál
-Következő lépés, hogy egy leíró fájlt készítesz hozzá! Ne rémülj, meg ezt az esetek döntő többségében odacopyzod valahonnét, és azt a pár releváns adatot átírod! Ugyanabba a mappába (data/sprites/tutorial/blue_grass200) a következőt teszed:
+Következő lépés, hogy egy leíró fájlt készítesz hozzá! Ne rémülj, meg ezt az esetek döntő többségében odacopyzod valahonnét, és azt a pár releváns adatot átírod! Ugyanabban a mappában (data/sprites/tutorial/blue_grass200) a következőt teszed:
 - Készítesz egy blue_grass200_s.json (s mint sprite) fájlt, aminek a tartalma:
 
 
@@ -139,7 +139,7 @@ Tulajdonképpen erre nem lenne szükség, ha droidok lennétek, és nem emberi l
   - "actor_id": "blue_grass200" - amikor leteszed ezt az aktort fogja letenni. Pont a blue_grass200 kell.
  - "type":"target_desc" technikai infó, ez mindig legyen itt.
 
-## Animációs aktor hozzáadása
+## Animációs aktor hozzáadása (eset II.)
 Teljesen hasonló a fentihez, úgyhogy engedd meg, hogy a mostani contentből hozzak elérési utat, és had emeljek onnét ki idetartozó részt! Ha hasonlót szeretnél hozzáadni, akkor ollózd össze nyugodtan már létezőkből te is!
 ### sprite és png
 Tulajdonképpen csak ez más! a run/data/sprites/rogue/creeps/skull alatt találsz egy jó példát! skull_move.png:
@@ -191,6 +191,7 @@ Azonban ügyelj rá, hogy minden képkocka mérete megegyezzen! skull_s.json-bő
         }
        
     ]
+
 Itt látod, hogy ez a koponya body_idle-ben is "repül" úgyhogy meg kell adni az összes animációs fázis bal felső sarkát. És egy képkocka méretét! 100x100 és az animációs fázisok egymást követik jobbra, úgyhogy 0,0 100,0 200,0 és így tovább.
 Érdekesség: "scale": 3.0 -ra van állítva, mert neki az "ütközési" mérete kicsi (szárnyait nem szeretnénk hogy ütközzön) data\actors\rogue\creeps\skull\skull_a.json -ból:
 
@@ -201,6 +202,39 @@ Itt látod, hogy ez a koponya body_idle-ben is "repül" úgyhogy meg kell adni a
 30x30. Ezt felszorzod 3-mal, és egy olyan 90x90-es méret ki is jön. Így nagyjából a feje fog ütközni. és a sprite amit kirajzol az ütközéshez képest középpontosan fel lesz nagyítva a 30x30 háromszorosára.
 
 Animációt bármire tehetsz gyakorlatilag. Falra ellenségre, vízre mindenre!
+
+## Border (eset III.)
+Bővebben olvashatsz arról, hogy hogyan kell szépen elnevezni a bordert:
+[Data mappa](https://github.com/Reaping2/Reaping2/wiki/Data-mappa)
+
+Border egy fancy feature, hogy ne legyen nagyon "kockás" egy pálya. Okosan az engine kirek a falak mellé kis kilógó bordert, hogy csinos legyen minden. Erre látsz egy jó példát: sprites\rogue\walls\ore\ore_wall100\
+
+A sprite leíró eléggé adja magát. Lehet, hogy változni fog, de most minden sprite-ot egyesével meg kell itt adni. ami nem nagyon nehéz mert egy fájlon belüli átnevezéssel egy copy után megoldható!
+
+Itt már variációkat is láthatsz borderenként és falanként is. Ezt is kezeli az engine. De ehhez az aktort is okosan kell megadnod, és a recognizer renderert is!
+
+Tekintsd meg az alábbi mappát a data mappádban:
+actors\rogue\walls\ore\ore_wall100\
+az actor leírónak tartalmaznia kell egy border_component-et, ettől lesz border. Ha varianciát szeretnél a borderben akkor:
+
+            {"name":"border_component",
+                "set":[{"random_sprites":[1,1,1]}]
+            }
+
+ahol [1,1,1] adja meg, hogy melyik bordert milyen valószínűséggel rakja le 3 féle border van (rogue_ore_wall100_x_border, rogue_ore_wall100_x_border_1, rogue_ore_wall100_x_border_2) ezeknek a súlyát adhatod itt meg. mindegyikből egyforma valószínűséggel fog választani.
+
+Ugyanezt megteheted az actor "testével" is:
+
+            {"name":"renderable_component",
+                "set":[{"layer":"buildings", "cast_shadow":1,
+                    "random_sprites":[3,1,3]}]
+            },
+
+Itt látod, hogy a ore_wall100 és ore_wall100_2-őt azonosan nagy eséllyel fogja választani, és 7-ből egyszer az ore_wall100_1-et. ore_wall100_3-at pedig nem használ, hiába van hozzá png :).
+
+
+
+Ha ezt mind megértetted akkor nagyon okos vagy, én elsőre nem érteném meg, és kérdeznék! Tedd te is ezt Slack-en.
 
 # Editor
 Minden adott, már csak le kell raknod az aktort, és nézni a csodát. Ehhez először is update_data.bat-ot indítsd el. Ez lefrissíti a data.pkg fájlt a data mappa alapján. (betömöríti oda a data mappát). Erre MINDEN módosítás után szükség van. M.I.N.D.E.N. módosítás után.
