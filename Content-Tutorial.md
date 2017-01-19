@@ -232,6 +232,15 @@ Ugyanezt megteheted az actor "testével" is:
 
 Itt látod, hogy a ore_wall100 és ore_wall100_2-őt azonosan nagy eséllyel fogja választani, és 7-ből egyszer az ore_wall100_1-et. ore_wall100_3-at pedig nem használ, hiába van hozzá png :).
 
+Kell még egy border recognizer, és egy border renderer még, hogy szép bordert rajzoljon az engine:
+
+        "recognizers":
+        [
+            {"recognizer":"idle",
+                "renderer":"idle"},
+            {"recognizer":"border",
+                "renderer":"border"}
+        ],
 
 
 Ha ezt mind megértetted akkor nagyon okos vagy, én elsőre nem érteném meg, és kérdeznék! Tedd te is ezt Slack-en.
