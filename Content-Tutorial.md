@@ -16,7 +16,7 @@ Hopsz kék lett maradhat? Igen mert senki nem mondta, hogy zöld füvet kell raj
 Kép megvan, most mi jön?
 
 ### Sprite-ot csinál
-Következő lépés, hogy egy leíró fájlt készítesz hozzá! Ne rémülj, meg ezt az esetek döntő többségében odacopyzod valahonnét, és azt a pár releváns adatot átírod! Ugyanabba a mappába a következőt teszed:
+Következő lépés, hogy egy leíró fájlt készítesz hozzá! Ne rémülj, meg ezt az esetek döntő többségében odacopyzod valahonnét, és azt a pár releváns adatot átírod! Ugyanabba a mappába (data/sprites/tutorial/blue_grass200) a következőt teszed:
 - Készítesz egy blue_grass200_s.json (s mint sprite) fájlt, aminek a tartalma:
 
 
@@ -85,6 +85,7 @@ Ez egy izgalmas rész, a lehetőségeid itt eléggé robbanásszerűen megnőnek
 ### recognizer
 Majdnem ott vagyunk. A rendszer úgy működik, hogy érti, hogy aktor, meg érti hogy sprite. Látja a png-t, és ezeknek örül. De kirajzolni ennyiből még nem fogja! Roppant egyszerű oka van, azért nem, hogy az actorod tudjon különböző mozgásokat végezni. Meghalni, futni, állni, énekelni, cincogni, vagy bármi extrém perverz dolgot ügyködni, amire gondolni sem merek de Csilla vagy Hellx vagy Sin már rég megszülte éjsötét lélekbugyrában.
 Ez az aktor viszont buta!
+- blue_grass200_r.json kerüljön a data/actors/tutorial/blue_grass200 mappába. (r mint recognizer).
 
         [
             {
@@ -98,4 +99,10 @@ Ez az aktor viszont buta!
             }
         ]
 
-- "name" a szokásos. az actor ID-je
+- "name" a szokásos. az actor ID-je.
+- "recognizers" ide most egy recognizer és egy renderer páros kerül
+ - "recognizer":"idle" ez a recognizer azt ismeri fel, hogy az actor éppen nem mozog. (áll egy helyben, akkor szól a hozzá tartozó renderernek, hogy rajzolja ki
+ - "renderer":"idle" ha a hozzá tartozó recognizer úgy látja - és most mindig így fogja látni - ő kirajzolja a "body_idle" animációs fázist. (emlékszel, ezt állítottuk be névnek az animations részben a sprite-nál? lapozz csak vissza!)
+- "type":"recognizer_desc" ez a blokk egy recognizert írt le. Technikai infó. Minden recognizer leírónál ez marad!
+
+
