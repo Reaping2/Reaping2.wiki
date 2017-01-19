@@ -16,4 +16,32 @@ Hopsz kék lett maradhat? Igen mert senki nem mondta, hogy zöld füvet kell raj
 Kép megvan, most mi jön?
 
 ### Sprite-ot csinál
-Következő lépés, hogy egy leíró fájlt készítesz hozzá!
+Következő lépés, hogy egy leíró fájlt készítesz hozzá! Ugyanabba a mappába:
+- Készítesz egy blue_grass200_s.json fájlt, aminek a tartalma:
+    [
+        {
+            "texture_path":"blue_grass200.png",
+            "actor_visuals":
+            [{
+                "animations" : 
+                [{
+                    "w" : 200,
+                    "h" : 200,
+                    "name" : "body_idle",
+                    "phases":[{"x":0,"y":0}],
+                    "scale" : 1.0
+                }], "name" : "blue_grass200"
+            }]
+        }
+    ]
+
+Emlékeztetőül, erről egy bővebb leírás található: [Data mappa](https://github.com/Reaping2/Reaping2/wiki/Data-mappa) Most csak a minimális technikai részletekre szorítkoznék.
+- "texture_path" legyen a blue_grass200.png neve.
+- "animations" roppant egyszerű lesz, mert csak egy animációs fázis van, és buta is a fű mert csak úgy áll egy helyben és nem csinál semmit. Ezért:
+ - "w" legyen a szélessége pixelben azaz 200.
+ - "h" legyen a magassága pixelben azaz 200.
+ - "name" az animáció neve, ami bizony "body_idle" mert így fogja felismerni a recognizer később
+ - "phases" egy fázis van, és az a bal felső sarokra mutat ami [{"x":0,"y":0}] így fejezhető ki.
+ - "scale" a fű látható része és az a rész amihez ütközni lehet megegyezik - mivel nem lehet vele ütközni - ezért ez 1.0. (erről bővebben később, nem baj, ha nem érted, nem tudok úgyse fogalmazni rendesen!)
+- "name" ez pedig legyen blue_grass200, későbbiekben ezzel lehet erre a sprite-ra hivatkozni. Ez lesz az ID-ja.
+
