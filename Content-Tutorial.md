@@ -14,6 +14,7 @@ Mert nagy király vagy. Te szeretnéd megtartani az eddigi dolgokat, és kiegés
 Vegyünk sorra néhány egyszerű előforduló esetet!
 
 ## Háttér hozzáadása
+Ezt az esetet megtalálod a data/sprites/tutorial és a data/actors/tutorial alatt
 ### Megrajzol
 Szeretnél füvet rajzolni, mert van aki ilyet RAJZOL.
 ![](https://github.com/HalalUr/Reaping2/blob/master/run/data/sprites/tutorial/blue_grass200/blue_grass200.png?raw=true)
@@ -137,6 +138,19 @@ Tulajdonképpen erre nem lenne szükség, ha droidok lennétek, és nem emberi l
   - "cursor_id": "blue_grass200" - amikor még nem tetted le az actort az editorban, az itt megadott actor lesz az egered. Hát nekünk a blue_grass200 az egerünk, jó az!
   - "actor_id": "blue_grass200" - amikor leteszed ezt az aktort fogja letenni. Pont a blue_grass200 kell.
  - "type":"target_desc" technikai infó, ez mindig legyen itt.
+
+## Animációs aktor hozzáadása
+Teljesen hasonló a fentihez, úgyhogy engedd meg, hogy a mostani contentből hozzak elérési utat, és had emeljek onnét ki idetartozó részt! Ha hasonlót szeretnél hozzáadni, akkor ollózd össze nyugodtan már létezőkből te is!
+### sprite és png
+Tulajdonképpen csak ez más! a run/data/sprites/rogue/creeps/skull alatt találsz egy jó példát!
+
+![](https://github.com/HalalUr/Reaping2/blob/master/run/data/sprites/rogue/creeps/skull/skull_move.png?raw=true)
+
+Ez egy hosszú animációs "csík". Nem kell egymás mellé raknod, teheted több sorba is. 2k-nál ne legyél szélesebb!
+
+
+
+
 
 # Editor
 Minden adott, már csak le kell raknod az aktort, és nézni a csodát. Ehhez először is update_data.bat-ot indítsd el. Ez lefrissíti a data.pkg fájlt a data mappa alapján. (betömöríti oda a data mappát). Erre MINDEN módosítás után szükség van. M.I.N.D.E.N. módosítás után.
