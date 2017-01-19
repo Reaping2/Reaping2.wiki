@@ -48,7 +48,7 @@ Emlékeztetőül, erről egy bővebb leírás található: [Data mappa](https://
  - "scale" a fű látható része és az a rész amihez ütközni lehet megegyezik - mivel nem lehet vele ütközni - ezért ez 1.0. (erről bővebben később, nem baj, ha nem érted, nem tudok úgyse fogalmazni rendesen!)
 - "name" ez pedig legyen blue_grass200, későbbiekben ezzel lehet erre a sprite-ra hivatkozni. Ez lesz az ID-ja.
 
-### actort készítesz
+### Actort készít
 Ez egy izgalmas rész, a lehetőségeid itt eléggé robbanásszerűen megnőnek, de te ezzel mit se törődj, mert itt is a copyzást javaslom. Átírni viszont jóval kevesebb részt kell majd, ha jól copyzol! Külön leírás fog szólni arról, hogy itt mily csodás dolgokra nyílik lehetőséged később. De nem most!
 - készítesz egy mappát az actornak data/actors/tutorial/blue_grass200
 - ebben fogsz ezentúl dolgozni. készíts egy blue_grass200_a.json fájlt. (a mint actor.)
@@ -82,7 +82,7 @@ Ez egy izgalmas rész, a lehetőségeid itt eléggé robbanásszerűen megnőnek
   - "class":"no_collision" hát sehogy :)
   - "radius":200 ez az "ütközési" mérete az actornak. Ez a méret van beszorozva a scale-lel a sprite-ból, és így jön ki a végén a valós méret. Erre figyelj, mert ezt át kell írnod, ha nem 200x200-as a képed!
 
-### recognizer
+### Recognizert állít
 Majdnem ott vagyunk. A rendszer úgy működik, hogy érti, hogy aktor, meg érti hogy sprite. Látja a png-t, és ezeknek örül. De kirajzolni ennyiből még nem fogja! Roppant egyszerű oka van, azért nem, hogy az actorod tudjon különböző mozgásokat végezni. Meghalni, futni, állni, énekelni, cincogni, vagy bármi extrém perverz dolgot ügyködni, amire gondolni sem merek de Csilla vagy Hellx vagy Sin már rég megszülte éjsötét lélekbugyrában.
 Ez az aktor viszont buta!
 - blue_grass200_r.json kerüljön a data/actors/tutorial/blue_grass200 mappába. (r mint recognizer).
@@ -105,4 +105,27 @@ Ez az aktor viszont buta!
  - "renderer":"idle" ha a hozzá tartozó recognizer úgy látja - és most mindig így fogja látni - ő kirajzolja a "body_idle" animációs fázist. (emlékszel, ezt állítottuk be névnek az animations részben a sprite-nál? lapozz csak vissza!)
 - "type":"recognizer_desc" ez a blokk egy recognizert írt le. Technikai infó. Minden recognizer leírónál ez marad!
 
+### Target az editornak
+Tulajdonképpen erre nem lenne szükség, ha droidok lennétek, és nem emberi lények! Mert a fentiekből az engine már ki tudja rajzolni az aktort. Csak mi emberi lények bénák vagyunk, és szeretjük elhelyezni egy fain kis grafikus editorban (tm) az újonnan készített actort a pályára, és nem pedig beírni kézzel valami katyvasz json fájlba mint az állatok! Ezért készítesz egy target leírót az editornak (ez is copypaste):
+- blue_grass200_t.json kerüljön a data/actors/tutorial/blue_grass200 mappába. (t mint target).
+
+        [
+            {
+                "target_name": "wall_target" ,
+                "name": "blue_grass200" ,
+                "setters":
+                {
+                    "cursor_id": "blue_grass200" ,
+                    "actor_id": "blue_grass200"
+                },
+                "type":"target_desc"
+            }
+        ]
+
+ - "target_name": "wall_target" - a wall_target egy egyszerű target, azt mutatja, és azt teszi le amit kell. nagyrészt ezt fogjuk használni.
+ - "name" nincs itt semmi meglepetés, ez az actor Id-je
+ - "setters"
+  - "cursor_id": "blue_grass200" - amikor még nem tetted le az actort az editorban, az itt megadott actor lesz az egered. Hát nekünk a blue_grass200 az egerünk, jó az!
+  - "actor_id": "blue_grass200" - amikor leteszed ezt az aktort fogja letenni. Pont a blue_grass200 kell.
+ - "type":"target_desc" technikai infó, ez mindig legyen itt.
 
