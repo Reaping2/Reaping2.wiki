@@ -16,8 +16,8 @@ Hopsz kék lett maradhat? Igen mert senki nem mondta, hogy zöld füvet kell raj
 Kép megvan, most mi jön?
 
 ### Sprite-ot csinál
-Következő lépés, hogy egy leíró fájlt készítesz hozzá! Ugyanabba a mappába:
-- Készítesz egy blue_grass200_s.json fájlt, aminek a tartalma:
+Következő lépés, hogy egy leíró fájlt készítesz hozzá! Ne rémülj, meg ezt az esetek döntő többségében odacopyzod valahonnét, és azt a pár releváns adatot átírod! Ugyanabba a mappába a következőt teszed:
+- Készítesz egy blue_grass200_s.json (s mint sprite) fájlt, aminek a tartalma:
     [
         {
             "texture_path":"blue_grass200.png",
@@ -44,4 +44,34 @@ Emlékeztetőül, erről egy bővebb leírás található: [Data mappa](https://
  - "phases" egy fázis van, és az a bal felső sarokra mutat ami [{"x":0,"y":0}] így fejezhető ki.
  - "scale" a fű látható része és az a rész amihez ütközni lehet megegyezik - mivel nem lehet vele ütközni - ezért ez 1.0. (erről bővebben később, nem baj, ha nem érted, nem tudok úgyse fogalmazni rendesen!)
 - "name" ez pedig legyen blue_grass200, későbbiekben ezzel lehet erre a sprite-ra hivatkozni. Ez lesz az ID-ja.
+
+### actort készítesz
+Ez egy izgalmas rész, a lehetőségeid itt eléggé robbanásszerűen megnőnek, de te ezzel mit se törődj, mert itt is a copyzást javaslom. Átírni viszont jóval kevesebb részt kell majd, ha jól copyzol! Külön leírás fog szólni arról, hogy itt mily csodás dolgokra nyílik lehetőséged később. De nem most!
+- készítesz egy mappát az actornak data/actors/tutorial/blue_grass200
+- ebben fogsz ezentúl dolgozni. készíts egy blue_grass200_a.json fájlt. (a mint actor.)
+    [
+        {
+            "name":"rogue_grass200",
+            "components":
+            [
+                {"name":"position_component"},
+                {"name":"renderable_component",
+                    "set":[{"layer":"background", "receive_blood": 1, "receive_shadow": 1}]
+                },
+                {"name":"collision_component",
+                    "set":[{"class":"no_collision", "radius":200}]
+                }
+            ]
+        }
+    ]
+- "name" a sprite-od ID-je, azaz: blue_grass200. (ez valójában az actorod id-je, és a sprite id-je kell, hogy ezzel megegyezzen, de mi volt előbb a tyúk vagy a tojás?)
+- "components" ide kerülhet mindenféle dolog amit az actor művelni tud. De nekünk buta aktor kell úgyhogy:
+ - "name":"position_component" mert szeretnénk, hogy legyen pozíciója a térképen. Koordinátái konkrétan.
+ - "name":"renderable_component" ő kell ahhoz, hogy ki legyen rajzolva a térképre.
+  - "layer":"background" így ő a háttérre lesz rajzolva
+  - "receive_blood": 1 - esik rá vér
+  - "receive_shadow": 1 - meg árnyék
+ - "name":"collision_component" ki kell fejeznünk, hogy mi módon fog ütközni a többi aktorral.
+  - "class":"no_collision" hát sehogy :)
+  - "radius":200 ez az "ütközési" mérete az actornak. Ez a méret van beszorozva a scale-lel a sprite-ból, és így jön ki a végén a valós méret. Erre figyelj, mert ezt át kell írnod, ha nem 200x200-as a képed!
 
