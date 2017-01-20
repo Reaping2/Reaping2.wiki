@@ -41,7 +41,7 @@ Következő lépés, hogy egy leíró fájlt készítesz hozzá! Ne rémülj, me
                     [{
                         "w" : 200,
                         "h" : 200,
-                        "name" : "body_idle",
+                        "name" : "idle",
                         "phases":[{"x":0,"y":0}],
                         "scale" : 1.0
                     }], "name" : "blue_grass200"
@@ -55,7 +55,7 @@ Emlékeztetőül, erről egy bővebb leírás található: [Data mappa](https://
 - "animations" roppant egyszerű lesz, mert csak egy animációs fázis van, és buta is a fű mert csak úgy áll egy helyben és nem csinál semmit. Ezért:
  - "w" legyen a szélessége pixelben azaz 200.
  - "h" legyen a magassága pixelben azaz 200.
- - "name" az animáció neve, ami bizony "body_idle" mert így fogja felismerni a recognizer később
+ - "name" az animáció neve, ami bizony "idle" mert így fogja felismerni a recognizer később
  - "phases" egy fázis van, és az a bal felső sarokra mutat ami [{"x":0,"y":0}] így fejezhető ki.
  - "scale" a fű látható része és az a rész amihez ütközni lehet megegyezik - mivel nem lehet vele ütközni - ezért ez 1.0. (erről bővebben később, nem baj, ha nem érted, nem tudok úgyse fogalmazni rendesen!)
 - "name" ez pedig legyen blue_grass200, későbbiekben ezzel lehet erre a sprite-ra hivatkozni. Ez lesz az ID-ja.
@@ -114,7 +114,7 @@ Ez az aktor viszont buta!
 - "name" a szokásos. az actor ID-je.
 - "recognizers" ide most egy recognizer és egy renderer páros kerül
  - "recognizer":"idle" ez a recognizer azt ismeri fel, hogy az actor éppen nem mozog. (áll egy helyben, akkor szól a hozzá tartozó renderernek, hogy rajzolja ki
- - "renderer":"idle" ha a hozzá tartozó recognizer úgy látja - és most mindig így fogja látni - ő kirajzolja a "body_idle" animációs fázist. (emlékszel, ezt állítottuk be névnek az animations részben a sprite-nál? lapozz csak vissza!)
+ - "renderer":"idle" ha a hozzá tartozó recognizer úgy látja - és most mindig így fogja látni - ő kirajzolja a "idle" animációs fázist. (emlékszel, ezt állítottuk be névnek az animations részben a sprite-nál? lapozz csak vissza!)
 - "type":"recognizer_desc" ez a blokk egy recognizert írt le. Technikai infó. Minden recognizer leírónál ez marad!
 
 ### Target az editornak
@@ -160,7 +160,7 @@ Azonban ügyelj rá, hogy minden képkocka mérete megegyezzen! skull_s.json-bő
 
 ...
 
-                      "name" : "body_idle",
+                      "name" : "idle",
                       "phases" : [
                          {"x" : 0,"y" : 0},
                          {"x" : 100,"y" : 0},
@@ -194,7 +194,7 @@ Azonban ügyelj rá, hogy minden képkocka mérete megegyezzen! skull_s.json-bő
        
     ]
 
-Itt látod, hogy ez a koponya body_idle-ben is "repül" úgyhogy meg kell adni az összes animációs fázis bal felső sarkát. És egy képkocka méretét! 100x100 és az animációs fázisok egymást követik jobbra, úgyhogy 0,0 100,0 200,0 és így tovább.
+Itt látod, hogy ez a koponya idle-ben is "repül" úgyhogy meg kell adni az összes animációs fázis bal felső sarkát. És egy képkocka méretét! 100x100 és az animációs fázisok egymást követik jobbra, úgyhogy 0,0 100,0 200,0 és így tovább.
 Érdekesség: "scale": 3.0 -ra van állítva, mert neki az "ütközési" mérete kicsi (szárnyait nem szeretnénk hogy ütközzön) data\actors\rogue\creeps\skull\skull_a.json -ból:
 
             {"name":"collision_component",
