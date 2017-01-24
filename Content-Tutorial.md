@@ -1,7 +1,7 @@
 # Miről szól
 Mielőtt nekiugrasz ennek a tutorialnak erősen javasolt ennek az oldalnak az elolvasása: [Data mappa](https://github.com/Reaping2/Reaping2/wiki/Data-mappa)!
 
-Az alábbiakban lépésről lépésre megtudhatod az alapjait annak, hogyan adj hozzá új content-et a játékhoz. A grafikusok már most imádják, pedig még el sem olvasták. Te is szeretni fogod. YES YOU! Részletes leírást később készítek arról, hogy konkrétan milyen komponenseket és paramétereket állíthatsz még be. Itt tényleg bevezető jelleggel, hogy gyorsan tudj kipróbálni valami újat. Hogy hatékonyan tudj haladni, javaslom nyisd meg a data mappádat a játék mellett, és kövesd az itt leírtakat benne! Ugorjunk hát neki!
+Az alábbiakban lépésről lépésre megtudhatod az alapjait annak, hogyan adj hozzá új contentet a játékhoz. A grafikusok már most imádják, pedig még el sem olvasták. Te is szeretni fogod. YES YOU! Részletes leírást később készítek arról, hogy konkrétan milyen komponenseket és paramétereket állíthatsz még be. Itt tényleg bevezető jelleggel, hogy gyorsan tudj kipróbálni valami újat. Hogy hatékonyan tudj haladni, javaslom nyisd meg a data mappádat a játék mellett, és kövesd az itt leírtakat benne! Ugorjunk hát neki!
 
 # Easy way
 A legegyszerűbb, ha átírsz valami létező dolgot ésszerűen. Felülcsapsz valamit ami már eleve ott van. Egy régi falat, vagy egy régi hátteret. 
@@ -16,20 +16,20 @@ Mert nagy király vagy. Te szeretnéd megtartani az eddigi dolgokat, és kiegés
 Vegyünk sorra néhány egyszerű előforduló esetet!
 
 ## Háttér hozzáadása (eset I.)
-Ezt az esetet megtalálod a data/sprites/tutorial és a data/actors/tutorial alatt
+Ezt az esetet megtalálod a data/actors/tutorial  alatt
 ### Megrajzol
 Szeretnél füvet rajzolni, mert van aki ilyet RAJZOL.
-![](https://github.com/HalalUr/Reaping2/blob/master/run/data/sprites/tutorial/blue_grass200/blue_grass200.png?raw=true)
+![](https://github.com/HalalUr/Reaping2/blob/master/run/data/actors/tutorial/blue_grass200/blue_grass200.png?raw=true)
 Hopsz kék lett maradhat? Igen mert senki nem mondta, hogy zöld füvet kell rajzolni. Müvészet!
-- Bemásolod a helyére! data/sprites/..
-- Ez legyen most a data/sprites/tutorial/blue_grass200 mappa
+- Bemásolod a helyére! data/actors/..
+- Ez legyen most a data/actors/tutorial/blue_grass200 mappa
 - A neve pedig blue_grass200.png, mert ez a konvenció!
-(200x200-as kép, úgyhogy blue_grass200 a neve. Szorgalmas voltam, és eleve jó mappába raktam szép névvel. Erre bátorítalak téged, is mert akkor nem kell újabb 16 órát azzal töltenem, hogy rendbe rakjam a data mappát.)
+(200x200-as kép, úgyhogy blue_grass200 a neve. Szorgalmas voltam, és eleve jó mappába raktam szép névvel. Erre bátorítalak téged is, mert akkor nem kell újabb 16 órát (edited - 40+ órát) azzal töltenem, hogy rendbe rakjam a data mappát. ]amit persze magunknak köszönhetünk[)
 Kép megvan, most mi jön?
 
 ### Sprite-ot csinál
-Következő lépés, hogy egy leíró fájlt készítesz hozzá! Ne rémülj, meg ezt az esetek döntő többségében odacopyzod valahonnét, és azt a pár releváns adatot átírod! Ugyanabban a mappában (data/sprites/tutorial/blue_grass200) a következőt teszed:
-- Készítesz egy blue_grass200_s.json (s mint sprite) fájlt, aminek a tartalma:
+Következő lépés, hogy egy leíró fájlt készítesz hozzá! Ne rémülj meg, ezt az esetek döntő többségében odacopyzod valahonnét, és azt a pár releváns adatot átírod! Ugyanabban a mappában (data/actors/tutorial/blue_grass200) a következőt teszed:
+- Készítesz egy blue_grass200.sprite fájlt, aminek a tartalma:
 
 
         [
@@ -63,7 +63,7 @@ Emlékeztetőül, erről egy bővebb leírás található: [Data mappa](https://
 ### Actort készít
 Ez egy izgalmas rész, a lehetőségeid itt eléggé robbanásszerűen megnőnek, de te ezzel mit se törődj, mert itt is a copyzást javaslom. Átírni viszont jóval kevesebb részt kell majd, ha jól copyzol! Külön leírás fog szólni arról, hogy itt mily csodás dolgokra nyílik lehetőséged később. De nem most!
 - készítesz egy mappát az actornak data/actors/tutorial/blue_grass200
-- ebben fogsz ezentúl dolgozni. készíts egy blue_grass200_a.json fájlt. (a mint actor.)
+- ebben fogsz ezentúl dolgozni. készíts egy blue_grass200.actor fájlt.
 
 
         [
@@ -94,10 +94,10 @@ Ez egy izgalmas rész, a lehetőségeid itt eléggé robbanásszerűen megnőnek
   - "class":"no_collision" hát sehogy :)
   - "radius":200 ez az "ütközési" mérete az actornak. Ez a méret van beszorozva a scale-lel a sprite-ból, és így jön ki a végén a valós méret. Erre figyelj, mert ezt át kell írnod, ha nem 200x200-as a képed!
 
-### Recognizert állít
+### Rendert állít
 Majdnem ott vagyunk. A rendszer úgy működik, hogy érti, hogy aktor, meg érti hogy sprite. Látja a png-t, és ezeknek örül. De kirajzolni ennyiből még nem fogja! Roppant egyszerű oka van, azért nem, hogy az actorod tudjon különböző mozgásokat végezni. Meghalni, futni, állni, énekelni, cincogni, vagy bármi extrém perverz dolgot ügyködni, amire gondolni sem merek de Csilla vagy Hellx vagy Sin már rég megszülte éjsötét lélekbugyrában.
 Ez az aktor viszont buta!
-- blue_grass200_r.json kerüljön a data/actors/tutorial/blue_grass200 mappába. (r mint recognizer).
+- blue_grass200.render kerüljön a data/actors/tutorial/blue_grass200 mappába.
 
         [
             {
@@ -115,11 +115,11 @@ Ez az aktor viszont buta!
 - "recognizers" ide most egy recognizer és egy renderer páros kerül
  - "recognizer":"idle" ez a recognizer azt ismeri fel, hogy az actor éppen nem mozog. (áll egy helyben, akkor szól a hozzá tartozó renderernek, hogy rajzolja ki
  - "renderer":"idle" ha a hozzá tartozó recognizer úgy látja - és most mindig így fogja látni - ő kirajzolja a "idle" animációs fázist. (emlékszel, ezt állítottuk be névnek az animations részben a sprite-nál? lapozz csak vissza!)
-- "type":"recognizer_desc" ez a blokk egy recognizert írt le. Technikai infó. Minden recognizer leírónál ez marad!
+- "type":"recognizer_desc" - obsolete nem kell.
 
 ### Target az editornak
 Tulajdonképpen erre nem lenne szükség, ha droidok lennétek, és nem emberi lények! Mert a fentiekből az engine már ki tudja rajzolni az aktort. Csak mi emberi lények bénák vagyunk, és szeretjük elhelyezni egy fain kis grafikus editorban (tm) az újonnan készített actort a pályára, és nem pedig beírni kézzel valami katyvasz json fájlba mint az állatok! Ezért készítesz egy target leírót az editornak (ez is copypaste):
-- blue_grass200_t.json kerüljön a data/actors/tutorial/blue_grass200 mappába. (t mint target).
+- blue_grass200.target kerüljön a data/actors/tutorial/blue_grass200 mappába.
 
         [
             {
@@ -139,17 +139,17 @@ Tulajdonképpen erre nem lenne szükség, ha droidok lennétek, és nem emberi l
  - "setters"
   - "cursor_id": "blue_grass200" - amikor még nem tetted le az actort az editorban, az itt megadott actor lesz az egered. Hát nekünk a blue_grass200 az egerünk, jó az!
   - "actor_id": "blue_grass200" - amikor leteszed ezt az aktort fogja letenni. Pont a blue_grass200 kell.
- - "type":"target_desc" technikai infó, ez mindig legyen itt.
+ - "type":"target_desc" - obsolete nem kell.
 
 ## Animációs aktor hozzáadása (eset II.)
 Teljesen hasonló a fentihez, úgyhogy engedd meg, hogy a mostani contentből hozzak elérési utat, és had emeljek onnét ki idetartozó részt! Ha hasonlót szeretnél hozzáadni, akkor ollózd össze nyugodtan már létezőkből te is!
 ### sprite és png
-Tulajdonképpen csak ez más! a run/data/sprites/rogue/creeps/skull alatt találsz egy jó példát! skull_move.png:
+Tulajdonképpen csak ez más! a run/data/actors/creeps/skull alatt találsz egy jó példát! skull_move.png:
 
-![](https://github.com/HalalUr/Reaping2/blob/master/run/data/sprites/rogue/creeps/skull/skull_move.png?raw=true)
+![](https://github.com/HalalUr/Reaping2/blob/master/run/data/actors/creeps/skull/skull_move.png?raw=true)
 
 Ez egy hosszú animációs "csík". Nem kell egymás mellé raknod, teheted több sorba is. 2k-nál ne legyél szélesebb!
-Azonban ügyelj rá, hogy minden képkocka mérete megegyezzen! skull_s.json-ből a releváns:
+Azonban ügyelj rá, hogy minden képkocka mérete megegyezzen! skull.sprite-ból a releváns:
 
     [
         {
@@ -195,7 +195,7 @@ Azonban ügyelj rá, hogy minden képkocka mérete megegyezzen! skull_s.json-bő
     ]
 
 Itt látod, hogy ez a koponya idle-ben is "repül" úgyhogy meg kell adni az összes animációs fázis bal felső sarkát. És egy képkocka méretét! 100x100 és az animációs fázisok egymást követik jobbra, úgyhogy 0,0 100,0 200,0 és így tovább.
-Érdekesség: "scale": 3.0 -ra van állítva, mert neki az "ütközési" mérete kicsi (szárnyait nem szeretnénk hogy ütközzön) data\actors\rogue\creeps\skull\skull_a.json -ból:
+Érdekesség: "scale": 3.0 -ra van állítva, mert neki az "ütközési" mérete kicsi (szárnyait nem szeretnénk hogy ütközzön) data\actors\creeps\skull\skull.actor -ból:
 
             {"name":"collision_component",
                 "set":[{"class":"creep", "radius":30}]
@@ -209,14 +209,14 @@ Animációt bármire tehetsz gyakorlatilag. Falra ellenségre, vízre mindenre!
 Bővebben olvashatsz arról, hogy hogyan kell szépen elnevezni a bordert:
 [Data mappa](https://github.com/Reaping2/Reaping2/wiki/Data-mappa)
 
-Border egy fancy feature, hogy ne legyen nagyon "kockás" egy pálya. Okosan az engine kirek a falak mellé kis kilógó bordert, hogy csinos legyen minden. Erre látsz egy jó példát: sprites\rogue\walls\ore\ore_wall100\
+Border egy fancy feature, hogy ne legyen nagyon "kockás" egy pálya. Okosan az engine kirek a falak mellé kis kilógó bordert, hogy csinos legyen minden. Erre látsz egy jó példát: actors\walls\ore\ore_wall100\
 
 A sprite leíró eléggé adja magát. Lehet, hogy változni fog, de most minden sprite-ot egyesével meg kell itt adni. ami nem nagyon nehéz mert egy fájlon belüli átnevezéssel egy copy után megoldható!
 
 Itt már variációkat is láthatsz borderenként és falanként is. Ezt is kezeli az engine. De ehhez az aktort is okosan kell megadnod, és a recognizer renderert is!
 
 Tekintsd meg az alábbi mappát a data mappádban:
-actors\rogue\walls\ore\ore_wall100\
+actors\walls\ore\ore_wall100\
 az actor leírónak tartalmaznia kell egy border_component-et, ettől lesz border. Ha varianciát szeretnél a borderben akkor:
 
             {"name":"border_component",
