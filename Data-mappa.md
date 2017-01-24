@@ -1,38 +1,33 @@
 # content nevezéktan
-## sprites
-Az alábbi néhány kategória leírja, hogy mit hogyan nevezzünk el, és mikor mit használjunk a sprites-ban.
-Jelenleg a sprites/rogue mappa rendezve van.
+## actors
+Az alábbi néhány kategória leírja, hogy mit hogyan nevezzünk el, és mikor mit használjunk a actors-ban.
+actors mappa rendezve van és Data mappa.
+
 ### png
-- új png-k kerüljenek a **sprites**-ba, (_textures obsolete ne haszáld_)
+- új png-k kerüljenek az **actors**-ba,
 - minden kisbetűvel pl. backgrounds, creeps
 - alulvonással elválasztva a szóhatárok pl. dragon\_stone
 - png neve tartalmazhatja a méretet pl. grass200
 - ha többféle méret is van belőle akkor mindegyik tartalmazza pl. mud100, mud50
 - méretet közvetlen a név mellé és nem elválasztva alulvonással pl. **grass200.png <- ok** (_grass\_200.png_ <- nem ok)
 
-### json
-- neve megegyezik a png nevével végén egy **"\_s"** pl. bush50_s.json
-- egy json azonos mappán belül leírhat több png-t is. a neve ekkor legyen általános pl. wood_block50_s.json (wood_block50_left.png és wood_block50_right.png)
+### .sprite
+- neve megegyezik a png nevével végén egy **".sprite"** pl. bush50.sprite
+- egy .sprite azonos mappán belül leírhat több png-t is. a neve ekkor legyen általános pl. wood_block50.sprite (wood_block50_left.png és wood_block50_right.png)
 
 ### mappák
-- minden önálló egység kerüljön mappába/almappába. pl. sprites/rogue/walls/ore/ore_wall50/ és sprites/rogue/walls/ore/ore_wall100/
+- minden önálló egység kerüljön mappába/almappába. pl. sprites/walls/ore/ore_wall50/ és sprites/walls/ore/ore_wall100/
 - többesszámot csak gyűjtőmappákban
-
-## actors
-Az actors mappa nevezéktana. actors/rogue rendezve van jelenleg.
+- minden önálló egység legyen külön mappában/almappában pl. actors/foregrounds/tree/
 
 ### actor leíró
-- elnevezési szabályok mint a sprites-nál, a végén **"\_a"** pl. grass200_a.json
+- elnevezési szabályok mint a sprites-nál, a végén **".actor"** pl. grass200.actor
 
 ### actor recognizer
-- elnevezési szabályok mint a sprites-nál, a végén **"\_r"** pl. grass200_r.json
+- elnevezési szabályok mint a sprites-nál, a végén **".render"** pl. grass200.render
 
 ### editor target
-- elnevezési szabályok mint a sprites-nál, a végén **"\_t"** pl. grass200_t.json
-
-### mappák
-- ha van értelme kövesse a sprites mappa szerkezetét pl. falak, hátterek, egyszerű tárgyak
-- minden önálló egység legyen külön mappában/almappában pl. actors/rogue/foregrounds/tree/
+- elnevezési szabályok mint a sprites-nál, a végén **".target"** pl. grass200.target
 
 ## special
 - a borderek speciális nevezéktannal rendelkeznek. minden entitásnak - általában falak - lehet speciálisan külső és/vagy belső bordere.
@@ -50,9 +45,10 @@ Az actors mappa nevezéktana. actors/rogue rendezve van jelenleg.
 - ha egy elemből több variácót szeretnél engine támogatással, akkor az első neve maradjon a szokásos, a többi mögé még egy \_1 \_2 satöbbi kerülhet pl. wall_left_border.png, wall_left_border_1.png, wall_left_border_2.png (3 különböző variáció)
 
 # content mi micsoda
-## sprites
-Ide kerül be a nyers content png formájában. Minden png-hez egy json leíró fájl, ami megmondja az engine-nek, hogy hogyan értelmezze a kapott képet.
+## actors
+Ide kerül be a nyers content png formájában. Minden png-hez egy .sprite leíró fájl, ami megmondja az engine-nek, hogy hogyan értelmezze a kapott képet.
 Egy png tartalmazhat több sprite-ot, több animációs fázist is.
+Az actorsba kerül még minden fizikai dolog leírásra a játékban. Egy lény, egy tárgy, háttér bármi amit látunk, él vagy mozog. Egy mappán több leíró file lehet.
 
     [
         {
@@ -91,10 +87,8 @@ itt kell meghatározni pl. a kép/animációs kocka méreteit, hány kocka van
 ### name
 egyedi azonosító, amivel később tudunk erre a sprite-ra hivatkozni.
 
-## actors
-Az actorsba kerül minden fizikai dolog leírásra a játékban. Egy lény, egy tárgy, háttér bármi amit látunk, él vagy mozog. Egy mappán belül háromféle leíró json file lehet.
 ### actor leíró
-Az actor leíró _a.json végű. Ez írja le, hogy egy entitás hogyan viselkedik, mik a tulajdonságai. Eszik-e vagy isszák.
+Az actor leíró .actor végű. Ez írja le, hogy egy entitás hogyan viselkedik, mik a tulajdonságai. Eszik-e vagy isszák.
 
     [
         {
@@ -115,8 +109,8 @@ Az actor leíró _a.json végű. Ez írja le, hogy egy entitás hogyan viselkedi
  - "name" - egyedi azonosító az actorhoz. A vele megegyező nevű sprite-okkal köti össze az actort.
  - "components" - attól függően fog viselkedni egy aktor, hogy milyen komponensek kerülnek bele. (bővebben a komponensekről később)
  
-### actor recognizer leíró
- A _r.json végű fájlok. Recognizer-ek és rendererek egy aktorhoz. Ez határozza meg, Hogy mikor melyik sprite legyen kirajolva egy aktorhoz.
+### actor renderer leíró
+ A .render végű fájlok. Recognizer-ek és rendererek egy aktorhoz. Ez határozza meg, Hogy mikor melyik sprite legyen kirajolva egy aktorhoz.
  Mozgás közben a mozgás animáció, álláskor az idle. Ha meghal akkor a halál. Különböző recognizerek - ezek ismerik fel, hogy épp mit csinál egy aktor, és különböző renderer-ek  vannak.- ezek rajzolják ki.
  
      [
@@ -137,10 +131,10 @@ Az actor leíró _a.json végű. Ez írja le, hogy egy entitás hogyan viselkedi
      
 - "name" - egyedi azonosító az actorhoz. Ez köti össze a recognizer leírót az aktorral.
 - "recognizers" - felsorolhatóak a recognizer-renderer párok
-- "type" - engine-nek kell, hogy rájöjjön, hogy ez egy recognizer leíró, és ne a nevezéktanból kelljen kitalálnia
+- "type" - obsolete törölve lesz.
 
 ### editor target
-A _t.json végű fájlok. Ha szeretnénk, hogy editorban is látszódjon az actor, fel kell venni egy ilyen file-t is. Leírása a README.txt-ben található az editor_targets mappában.
+A .target végű fájlok. Ha szeretnénk, hogy editorban is látszódjon az actor, fel kell venni egy ilyen file-t is. Leírása a README.txt-ben található az editor_targets mappában.
 
     [
         {
