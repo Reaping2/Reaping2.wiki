@@ -3,6 +3,11 @@
 Az alábbi néhány kategória leírja, hogy mit hogyan nevezzünk el, és mikor mit használjunk a actors-ban.
 actors mappa rendezve van és Data mappa.
 
+### mappák
+- minden önálló egység kerüljön mappába/almappába. pl. sprites/walls/ore/ore_wall50/ és sprites/walls/ore/ore_wall100/
+- többesszámot csak gyűjtőmappákban
+- minden önálló egység legyen külön mappában/almappában pl. actors/foregrounds/tree/
+
 ### png
 - új png-k kerüljenek az **actors**-ba,
 - minden kisbetűvel pl. backgrounds, creeps
@@ -11,19 +16,14 @@ actors mappa rendezve van és Data mappa.
 - ha többféle méret is van belőle akkor mindegyik tartalmazza pl. mud100, mud50
 - méretet közvetlen a név mellé és nem elválasztva alulvonással pl. **grass200.png <- ok** (_grass\_200.png_ <- nem ok)
 
-### .sprite
+### sprite
 - neve megegyezik a png nevével végén egy **".sprite"** pl. bush50.sprite
 - egy .sprite azonos mappán belül leírhat több png-t is. a neve ekkor legyen általános pl. wood_block50.sprite (wood_block50_left.png és wood_block50_right.png)
 
-### mappák
-- minden önálló egység kerüljön mappába/almappába. pl. sprites/walls/ore/ore_wall50/ és sprites/walls/ore/ore_wall100/
-- többesszámot csak gyűjtőmappákban
-- minden önálló egység legyen külön mappában/almappában pl. actors/foregrounds/tree/
-
-### actor leíró
+### actor
 - elnevezési szabályok mint a sprites-nál, a végén **".actor"** pl. grass200.actor
 
-### actor recognizer
+### render
 - elnevezési szabályok mint a sprites-nál, a végén **".render"** pl. grass200.render
 
 ### editor target
