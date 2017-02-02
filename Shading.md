@@ -1,17 +1,25 @@
 # Shading
 ## Elso kirajzolas
 Egy-egy actorhoz meg lehet adni, hogy milyen primary shaderrel keruljon kirajzolasra, erre a renderable component
-'''   "shader_id"
+
+    "shader_id"
+
 propertyje alkalmas. A property a shader nevet varja, pl. a water.fs, water.vs shaderek hasznalatahoz
-'''   "shader_id":"water"
+
+    "shader_id":"water"
+
 irando az actorba.
 A default shader az elsodleges rajzolashoz a sprite2 nevezetu. O rajzolja ki az effektek nelkuli vilagot, illetve kirajzolja hatterbe a bump mapet is. Ha folulcsapod, akkor legy oly jo, es gondoskodj a bump map karbantartasarol.
 
 ## Postprocessing
 Ezen tul lehetoseg nyilik postprocessorok megadasara. A postprocessor shaderek listajat a renderable component
-'''   "postprocessors"
+
+    "postprocessors"
+
 propertyjevel lehet megadni, valahogy igy:
-'''   "postprocessors":["water_postprocess"]
+
+    "postprocessors":["water_postprocess"]
+
 Ez pl. az adott actorok lathato reszen a water_postprocess.{fs,vs} shadert futtatja.
 
 ## Extra texturak
@@ -29,13 +37,19 @@ Ezek nagy reszere van pelda, javaslom a blue_water50, dragon_stone* lelkes bogar
 
 ## Todo
 Mi lesz itt meg?
+
 -postprocess masknak eleg egy GL_BYTE, most kap 32 bitet. Meh.
+
 -bump mapnek megintcsak eleg ~16 bit, most az is 32 bitet zabal. Meh.
+
 -a secondary, ternary etc. texturakat automatice ki kell pakolni a shadereknek elerhetore, egyelore nem volt erre szukseg. amint lesz, kikerulnek
+
 -shadowt at fogom irni a mostani naiv approachrol tobb, pontszeru fenyforrast tamogatora. meg persze zseblampa effect is lesz, ha epp ugy kell.
 
 # Debugolas
 Latni szeretned, hogy mi is tortenik. Az neha jol jon.
 Erre van a settings.json:
-'''graphics.shown_layer : {normal, sprite_cache, bump_map, postprocess_mask}
+
+    graphics.shown_layer : {normal, sprite_cache, bump_map, postprocess_mask}
+
 ertekek egyiket kell belevesni, es ettol fuggoen mas-mas dolgot fogsz latni "vegso" kepkent futtataskor.
