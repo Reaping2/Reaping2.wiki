@@ -33,3 +33,8 @@ Mi lesz itt meg?
 -bump mapnek megintcsak eleg ~16 bit, most az is 32 bitet zabal. Meh.
 -a secondary, ternary etc. texturakat automatice ki kell pakolni a shadereknek elerhetore, egyelore nem volt erre szukseg. amint lesz, kikerulnek
 -shadowt at fogom irni a mostani naiv approachrol tobb, pontszeru fenyforrast tamogatora. meg persze zseblampa effect is lesz, ha epp ugy kell.
+
+# Debugolas
+Latni szeretned, hogy mi is tortenik. Az neha jol jon.
+Erre van a settings.json:
+graphics.shown_layer : {normal, sprite_cache, bump_map, postprocess_mask} ertekek egyiket kell belevesni, es ettol fuggoen mas-mas dolgot fogsz latni "vegso" kepkent futtataskor.
