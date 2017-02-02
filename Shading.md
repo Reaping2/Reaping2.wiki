@@ -1,17 +1,17 @@
 # Shading
 ## Elso kirajzolas
 Egy-egy actorhoz meg lehet adni, hogy milyen primary shaderrel keruljon kirajzolasra, erre a renderable component
-   "shader_id"
+'''   "shader_id"
 propertyje alkalmas. A property a shader nevet varja, pl. a water.fs, water.vs shaderek hasznalatahoz
-   "shader_id":"water"
+'''   "shader_id":"water"
 irando az actorba.
 A default shader az elsodleges rajzolashoz a sprite2 nevezetu. O rajzolja ki az effektek nelkuli vilagot, illetve kirajzolja hatterbe a bump mapet is. Ha folulcsapod, akkor legy oly jo, es gondoskodj a bump map karbantartasarol.
 
 ## Postprocessing
 Ezen tul lehetoseg nyilik postprocessorok megadasara. A postprocessor shaderek listajat a renderable component
-   "postprocessors"
+'''   "postprocessors"
 propertyjevel lehet megadni, valahogy igy:
-   "postprocessors":["water_postprocess"]
+'''   "postprocessors":["water_postprocess"]
 Ez pl. az adott actorok lathato reszen a water_postprocess.{fs,vs} shadert futtatja.
 
 ## Extra texturak
@@ -37,4 +37,5 @@ Mi lesz itt meg?
 # Debugolas
 Latni szeretned, hogy mi is tortenik. Az neha jol jon.
 Erre van a settings.json:
-graphics.shown_layer : {normal, sprite_cache, bump_map, postprocess_mask} ertekek egyiket kell belevesni, es ettol fuggoen mas-mas dolgot fogsz latni "vegso" kepkent futtataskor.
+'''graphics.shown_layer : {normal, sprite_cache, bump_map, postprocess_mask}
+ertekek egyiket kell belevesni, es ettol fuggoen mas-mas dolgot fogsz latni "vegso" kepkent futtataskor.
