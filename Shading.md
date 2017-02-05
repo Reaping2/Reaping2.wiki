@@ -53,3 +53,13 @@ Erre van a settings.json:
     graphics.shown_layer : {normal, sprite_cache, bump_map, postprocess_mask}
 
 ertekek egyiket kell belevesni, es ettol fuggoen mas-mas dolgot fogsz latni "vegso" kepkent futtataskor.
+
+    graphics.shown_layer_pp_id : water_postprocess
+
+ezzel lehet megadni shown_layer=postprocess_mask eseten, hogy melyk postprocessor maskjat mutassuk.
+
+Ki lehet kapcsolni egyes postprocessorokat:
+
+    graphics.pp_blacklist : [ "dragon_postprocess", "warp_postprocess" ]
+
+a postprocessorok listajanak megadasaval.
