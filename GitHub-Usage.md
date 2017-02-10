@@ -3,7 +3,7 @@ next-next-...-next
 
 **Git CMD** -t elindítjuk.
 
-GitHub oldalon: https://github.com/kvakmama/Reaping2
+GitHub oldalon: https://github.com/Reaping2/Reaping2
 
 "**Code**" fület megnyitjuk.
 
@@ -11,7 +11,7 @@ Leágazunk: Jobb felül **Fork** -ra rákattintunk.
 
 "**Clone or download**" gombot megnyomjuk és a linket bemásoljuk CMD-be.
 
-**CMD**-ben következő parancsokat futtatjuk:
+**CMD**-ben következő parancsokat futtatjuk (természetesen Kvakmama lecserélve a usernevedre):
 
 Belépünk a Reaping könyvtárba: **cd d:\Reaping2\KvakmamaReaping2\**
 
